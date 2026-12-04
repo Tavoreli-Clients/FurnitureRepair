@@ -6,8 +6,8 @@
   "indexable": 155,
   "noindex": 480,
   "noindexSample": [
-   "/shop/living-room/l-shaped-sofas/white-l-shaped-sofa",
-   "/shop/dining-room/dining-sets/modern-dining-set"
+   "/shop/dining-room/dining-sets/modern-dining-set",
+   "/shop/living-room/l-shaped-sofas/white-l-shaped-sofa"
   ],
   "sitemaps": {
    "/sitemap.xml": 12,
@@ -20,11 +20,11 @@
   "sitemapUrls": 155,
   "localImagesChecked": 264,
   "jsonLdTypes": {
-   "BreadcrumbList": 634,
+   "WebPage": 9,
    "FurnitureStore": 635,
    "LocalBusiness": 635,
    "WebSite": 635,
-   "WebPage": 9,
+   "BreadcrumbList": 634,
    "Service": 8,
    "FAQPage": 8,
    "VideoObject": 8,

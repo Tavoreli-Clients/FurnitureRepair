@@ -74,7 +74,7 @@ Fixed during the audit: long meta descriptions are now trimmed at a sentence, lo
 
 ## 3. Outstanding issues
 
-1. **The domain.** Everything points to `https://furniture-repair-web.vercel.app`. Change `siteUrl` in `content/business.json` when the real domain is live, before submitting to Google.
+1. **The domain.** Set to `https://furniturerepair.co.ke` (4 December 2026). Make `www.furniturerepair.co.ke` redirect to it in Cloudflare.
 2. **Stock-photo designs are noindex.** The 480 Unsplash designs share one template description, so they are kept out of search (visitors can still browse them). 74 products with their own photos and descriptions are indexed. Moving a design to `products.json` with real photos and words makes it indexable.
 3. **Stock images load from Unsplash.** If Unsplash changes or removes a photo, that design shows the "Photo coming soon" tile. Replacing them over time with your own photos is better for search and trust.
 4. **No product rich results** until prices are added (`priceKES`). This was a deliberate choice: prices are on request for now.
