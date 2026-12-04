@@ -6,22 +6,24 @@ import { Footer } from "@/components/Footer";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
 import { business, departments } from "@/lib/content";
 import { waLink } from "@/lib/whatsapp";
+import { businessLd, seo, websiteLd } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { Analytics } from "@/components/Analytics";
 
 const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], display: "swap" });
 const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(business.siteUrl),
-  title: {
-    default: "Furniture Repair | New furniture, repair, restoration and reupholstery",
-    template: "%s | Furniture Repair",
-  },
-  description:
-    "Shop sofas, recliners, dining sets, beds and more made to order, or get your furniture repaired, restored and reupholstered. Ask for a price on WhatsApp.",
-  openGraph: {
-    type: "website",
-    siteName: "Furniture Repair",
-    images: [{ url: "/media/hero/hero-poster.webp", width: 1280, height: 720 }],
+  title: { default: seo.defaultTitle, template: `%s | ${seo.siteName}` },
+  description: seo.defaultDescription,
+  applicationName: seo.siteName,
+  formatDetection: { telephone: false },
+  openGraph: { type: "website", siteName: seo.siteName, locale: seo.locale, images: [{ url: seo.defaultImage, width: 1280, height: 720 }] },
+  twitter: { card: "summary_large_image", images: [seo.defaultImage] },
+  verification: {
+    ...(seo.googleSiteVerification ? { google: seo.googleSiteVerification } : {}),
+    ...(seo.bingSiteVerification ? { other: { "msvalidate.01": seo.bingSiteVerification } } : {}),
   },
 };
 
@@ -43,6 +45,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </main>
         <Footer />
         <WhatsAppFab />
+        <JsonLd data={[businessLd(), websiteLd()]} />
+        <Analytics />
       </body>
     </html>
   );

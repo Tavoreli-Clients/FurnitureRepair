@@ -1,0 +1,296 @@
+{
+ "_readme": "Keyword map: which page should rank for which search. These are TARGETS chosen from what each page covers. None has been checked for search volume or competition: before building more content around one, check it in Google Search Console (Performance report, once the site has data) or Google Keyword Planner. One main page per keyword, so pages don't compete. Location words (e.g. 'in Nairobi', 'in Kenya') should be added only for areas confirmed in content/seo/locations.json, and then they point to that area's page.",
+ "verified": false,
+ "keywords": [
+  {
+   "keyword": "sofa repair",
+   "intent": "service",
+   "page": "/services/sofa-repair-upholstery"
+  },
+  {
+   "keyword": "sofa reupholstery",
+   "intent": "service",
+   "page": "/services/sofa-repair-upholstery"
+  },
+  {
+   "keyword": "upholstery services",
+   "intent": "service",
+   "page": "/services/sofa-repair-upholstery"
+  },
+  {
+   "keyword": "sofa fabric replacement",
+   "intent": "service",
+   "page": "/services/sofa-repair-upholstery"
+  },
+  {
+   "keyword": "leather sofa repair",
+   "intent": "service",
+   "page": "/services/sofa-repair-upholstery"
+  },
+  {
+   "keyword": "recliner repair",
+   "intent": "service",
+   "page": "/services/recliner-repair"
+  },
+  {
+   "keyword": "recliner mechanism repair",
+   "intent": "service",
+   "page": "/services/recliner-repair"
+  },
+  {
+   "keyword": "recliner sofa reupholstery",
+   "intent": "service",
+   "page": "/services/recliner-repair"
+  },
+  {
+   "keyword": "furniture restoration",
+   "intent": "service",
+   "page": "/services/furniture-restoration"
+  },
+  {
+   "keyword": "antique furniture restoration",
+   "intent": "service",
+   "page": "/services/furniture-restoration"
+  },
+  {
+   "keyword": "wooden furniture repair",
+   "intent": "service",
+   "page": "/services/wooden-furniture-repair-polishing"
+  },
+  {
+   "keyword": "furniture polishing",
+   "intent": "service",
+   "page": "/services/wooden-furniture-repair-polishing"
+  },
+  {
+   "keyword": "furniture varnishing",
+   "intent": "service",
+   "page": "/services/wooden-furniture-repair-polishing"
+  },
+  {
+   "keyword": "custom furniture",
+   "intent": "service",
+   "page": "/services/custom-furniture"
+  },
+  {
+   "keyword": "custom sofa",
+   "intent": "commercial",
+   "page": "/services/custom-furniture"
+  },
+  {
+   "keyword": "furniture made to order",
+   "intent": "commercial",
+   "page": "/services/custom-furniture"
+  },
+  {
+   "keyword": "sofa cleaning",
+   "intent": "service",
+   "page": "/services/furniture-cleaning"
+  },
+  {
+   "keyword": "upholstery cleaning",
+   "intent": "service",
+   "page": "/services/furniture-cleaning"
+  },
+  {
+   "keyword": "curtains",
+   "intent": "commercial",
+   "page": "/services/curtains-blinds"
+  },
+  {
+   "keyword": "curtain makers",
+   "intent": "service",
+   "page": "/services/curtains-blinds"
+  },
+  {
+   "keyword": "blinds",
+   "intent": "commercial",
+   "page": "/services/curtains-blinds"
+  },
+  {
+   "keyword": "sofa foam replacement",
+   "intent": "service",
+   "page": "/services/foam-cushion-replacement"
+  },
+  {
+   "keyword": "cushion replacement",
+   "intent": "service",
+   "page": "/services/foam-cushion-replacement"
+  },
+  {
+   "keyword": "sofa sets",
+   "intent": "commercial",
+   "page": "/shop/living-room/standard-sofas"
+  },
+  {
+   "keyword": "L-shaped sofa",
+   "intent": "commercial",
+   "page": "/shop/living-room/l-shaped-sofas"
+  },
+  {
+   "keyword": "sectional sofa",
+   "intent": "commercial",
+   "page": "/shop/living-room/u-shaped-sectionals"
+  },
+  {
+   "keyword": "recliner sofa",
+   "intent": "commercial",
+   "page": "/shop/living-room/recliner-sofas"
+  },
+  {
+   "keyword": "sofa bed",
+   "intent": "commercial",
+   "page": "/shop/living-room/sofa-beds"
+  },
+  {
+   "keyword": "accent chairs",
+   "intent": "commercial",
+   "page": "/shop/living-room/accent-chairs"
+  },
+  {
+   "keyword": "coffee tables",
+   "intent": "commercial",
+   "page": "/shop/living-room/coffee-tables"
+  },
+  {
+   "keyword": "TV stands",
+   "intent": "commercial",
+   "page": "/shop/living-room/tv-stands"
+  },
+  {
+   "keyword": "dining table set",
+   "intent": "commercial",
+   "page": "/shop/dining-room/dining-sets"
+  },
+  {
+   "keyword": "dining chairs",
+   "intent": "commercial",
+   "page": "/shop/dining-room/dining-chairs"
+  },
+  {
+   "keyword": "upholstered bed",
+   "intent": "commercial",
+   "page": "/shop/bedroom/upholstered-beds"
+  },
+  {
+   "keyword": "wooden beds",
+   "intent": "commercial",
+   "page": "/shop/bedroom/wooden-beds"
+  },
+  {
+   "keyword": "wardrobes",
+   "intent": "commercial",
+   "page": "/shop/bedroom/wardrobes"
+  },
+  {
+   "keyword": "office furniture",
+   "intent": "commercial",
+   "page": "/shop/office"
+  },
+  {
+   "keyword": "office chairs",
+   "intent": "commercial",
+   "page": "/shop/office/office-chairs"
+  },
+  {
+   "keyword": "executive desk",
+   "intent": "commercial",
+   "page": "/shop/office/executive-desks"
+  },
+  {
+   "keyword": "outdoor furniture",
+   "intent": "commercial",
+   "page": "/shop/outdoor"
+  },
+  {
+   "keyword": "living room furniture",
+   "intent": "commercial",
+   "page": "/shop/living-room"
+  },
+  {
+   "keyword": "bedroom furniture",
+   "intent": "commercial",
+   "page": "/shop/bedroom"
+  },
+  {
+   "keyword": "should I repair or replace my sofa",
+   "intent": "informational",
+   "page": "/resources/repair-or-replace-your-sofa"
+  },
+  {
+   "keyword": "leather vs fabric sofa",
+   "intent": "informational",
+   "page": "/resources/leather-vs-fabric-upholstery"
+  },
+  {
+   "keyword": "signs recliner needs repair",
+   "intent": "informational",
+   "page": "/resources/signs-your-recliner-needs-repair"
+  },
+  {
+   "keyword": "how to care for wooden furniture",
+   "intent": "informational",
+   "page": "/resources/how-to-care-for-wooden-furniture"
+  },
+  {
+   "keyword": "how long does furniture restoration take",
+   "intent": "informational",
+   "page": "/resources/how-long-does-furniture-restoration-take"
+  },
+  {
+   "keyword": "buying a custom sofa",
+   "intent": "informational",
+   "page": "/resources/buying-a-custom-sofa"
+  },
+  {
+   "keyword": "how to clean upholstered furniture",
+   "intent": "informational",
+   "page": "/resources/how-to-maintain-upholstered-furniture"
+  },
+  {
+   "keyword": "how to choose curtains",
+   "intent": "informational",
+   "page": "/resources/how-to-choose-curtains"
+  },
+  {
+   "keyword": "sofa repair cost",
+   "intent": "informational",
+   "page": "/resources/what-affects-sofa-repair-cost"
+  },
+  {
+   "keyword": "best upholstery fabric",
+   "intent": "informational",
+   "page": "/resources/how-to-choose-upholstery-fabric"
+  },
+  {
+   "keyword": "how to choose a dining table",
+   "intent": "informational",
+   "page": "/resources/how-to-choose-a-dining-table"
+  },
+  {
+   "keyword": "furniture repair",
+   "intent": "navigational/service",
+   "page": "/"
+  },
+  {
+   "keyword": "Furniture Repair",
+   "intent": "brand",
+   "page": "/"
+  },
+  {
+   "keyword": "furniture repair contact",
+   "intent": "navigational",
+   "page": "/contact"
+  },
+  {
+   "keyword": "furniture quote",
+   "intent": "transactional",
+   "page": "/quote"
+  },
+  {
+   "keyword": "design my own sofa",
+   "intent": "commercial",
+   "page": "/studio"
+  }
+ ]
+}

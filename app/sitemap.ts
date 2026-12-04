@@ -1,13 +1,9 @@
 import type { MetadataRoute } from "next";
-import { departments, products } from "@/lib/content";
-import { SITE_URL } from "@/lib/whatsapp";
+import { abs } from "@/lib/seo";
+import { MAIN_PAGES } from "@/lib/sitemaps";
 
+// The main pages. Departments, categories, products, services, guides and areas
+// have their own sitemaps, all listed in /sitemap_index.xml.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/shop", "/studio", "/services", "/quote", "/our-work", "/materials", "/about", "/contact", "/terms", "/privacy"];
-  return [
-    ...pages.map((p) => ({ url: `${SITE_URL}${p}`, priority: p === "" ? 1 : 0.8 })),
-    ...departments.map((d) => ({ url: `${SITE_URL}/shop/${d.slug}`, priority: 0.7 })),
-    ...departments.flatMap((d) => d.categories.map((c) => ({ url: `${SITE_URL}/shop/${d.slug}/${c.slug}`, priority: 0.6 }))),
-    ...products.map((p) => ({ url: `${SITE_URL}${p.href}`, priority: 0.6 })),
-  ];
+  return MAIN_PAGES.map((p) => ({ url: abs(p) }));
 }

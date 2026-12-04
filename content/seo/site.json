@@ -1,0 +1,14 @@
+{
+  "_readme": "Search settings Denis can edit. Leave a value null until it is confirmed. Verification codes come from Google Search Console and Bing Webmaster Tools (see docs/SEO-SETUP.md). ga4MeasurementId looks like G-XXXXXXXXXX.",
+  "siteName": "Furniture Repair",
+  "defaultTitle": "Furniture Repair | New furniture, repair, restoration and reupholstery",
+  "defaultDescription": "Shop sofas, recliners, dining sets, beds and more made to order, or get your furniture repaired, restored and reupholstered. Ask for a price on WhatsApp.",
+  "defaultImage": "/media/hero/hero-poster.webp",
+  "locale": "en_KE",
+  "twitterHandle": null,
+  "googleSiteVerification": null,
+  "bingSiteVerification": null,
+  "ga4MeasurementId": null,
+  "publishedVideosDate": "2026-12-04",
+  "noindexStockProducts": true
+}

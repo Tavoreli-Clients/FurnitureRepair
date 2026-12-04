@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { JsonLd } from "./JsonLd";
+import { breadcrumbLd } from "@/lib/seo";
 
 export function Breadcrumbs({ items }: { items: { href?: string; label: string }[] }) {
   return (
@@ -40,6 +42,7 @@ export function PageHeader({
     <section className="border-b border-line bg-ivory pt-[72px]">
       <div className="container-x py-12 md:py-16">
         {crumbs && <Breadcrumbs items={crumbs} />}
+        {crumbs && <JsonLd data={breadcrumbLd(crumbs)} />}
         {eyebrow && <p className="eyebrow mt-6">{eyebrow}</p>}
         <h1 className="mt-2 text-4xl font-semibold md:text-5xl">{title}</h1>
         {intro && <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone">{intro}</p>}

@@ -1,8 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { preload } from "react-dom";
 
 export function HeroFilm() {
+  // The poster is the largest thing on first paint, so fetch it early.
+  preload("/media/hero/hero-poster.webp", { as: "image", fetchPriority: "high" });
   const ref = useRef<HTMLVideoElement>(null);
   const [src, setSrc] = useState<string | null>(null);
 

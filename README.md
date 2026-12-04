@@ -40,4 +40,7 @@ All content lives in `content/`. The build stops with a clear message if a file 
 - `public/media/client` and `public/media/clips` are the client's own photos and videos.
 - `public/media/hero` is the approved hero film, unchanged (720p and a 480p copy for phones).
 - `media-originals/` (not committed) holds read-only copies of the client's original files.
-# FurnitureRepair
+
+## SEO and search
+
+See `docs/SEO-SETUP.md` for Google Search Console, Bing, GA4, Google Business Profile, sitemap submission and where each SEO setting lives. The latest audit is in `docs/SEO-REPORT.md`. Submit `/sitemap_index.xml` to search engines.

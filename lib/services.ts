@@ -1,5 +1,7 @@
 export type Service = {
   id: string;
+  /** Slug of the full landing page in lib/service-pages.ts */
+  page: string;
   name: string;
   short: string;
   benefit: string;
@@ -11,6 +13,7 @@ export type Service = {
 export const SERVICES: Service[] = [
   {
     id: "sofa-repair",
+    page: "sofa-repair-upholstery",
     name: "Sofa repair and reupholstery",
     short: "Reupholstery",
     benefit: "Keep the sofa you love, with new fabric or leather and fresh foam.",
@@ -23,6 +26,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: "recliner-repair",
+    page: "recliner-repair",
     name: "Recliner mechanism repair",
     short: "Recliner repair",
     benefit: "Recliners that stick, squeak or won't close, put right.",
@@ -35,6 +39,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: "wood-restoration",
+    page: "wooden-furniture-repair-polishing",
     name: "Wood restoration",
     short: "Wood restoration",
     benefit: "Solid wood and mahogany brought back to a rich, even finish.",
@@ -46,6 +51,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: "deep-cleaning",
+    page: "furniture-cleaning",
     name: "Deep cleaning",
     short: "Deep cleaning",
     benefit: "Fresh, clean sofas and mattresses.",
@@ -58,6 +64,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: "custom-furniture",
+    page: "custom-furniture",
     name: "Custom furniture",
     short: "Custom furniture",
     benefit: "Sofas, beds and dining sets made to your size, fabric and colour.",
@@ -70,6 +77,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: "curtains",
+    page: "curtains-blinds",
     name: "Curtains and soft furnishings",
     short: "Curtains",
     benefit: "Curtains, sheers and cushions made to match your furniture.",

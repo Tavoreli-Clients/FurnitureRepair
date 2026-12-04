@@ -2,17 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { business, departments } from "@/lib/content";
 import { waLink } from "@/lib/whatsapp";
+import { SERVICE_PAGES } from "@/lib/service-pages";
 import { Logo } from "./Logo";
 import { SocialIcons } from "./SocialIcons";
 
-const SERVICES = [
-  { href: "/services#sofa-repair", label: "Sofa repair and reupholstery" },
-  { href: "/services#recliner-repair", label: "Recliner mechanism repair" },
-  { href: "/services#wood-restoration", label: "Wood restoration" },
-  { href: "/services#deep-cleaning", label: "Deep cleaning" },
-  { href: "/services#custom-furniture", label: "Custom furniture" },
-  { href: "/services#curtains", label: "Curtains and soft furnishings" },
-];
+const SERVICES = SERVICE_PAGES.map((s) => ({ href: `/services/${s.slug}`, label: s.name }));
 
 export function Footer() {
   return (
@@ -26,7 +20,7 @@ export function Footer() {
           <SocialIcons />
         </div>
         <div>
-          <h2 className="eyebrow !text-white/60">Shop</h2>
+          <h2 className="eyebrow !text-white/75">Shop</h2>
           <ul className="mt-4 space-y-2 text-sm">
             {departments.map((d) => (
               <li key={d.slug}>
@@ -38,7 +32,7 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <h2 className="eyebrow !text-white/60">Services</h2>
+          <h2 className="eyebrow !text-white/75">Services</h2>
           <ul className="mt-4 space-y-2 text-sm">
             {SERVICES.map((s) => (
               <li key={s.href}>
@@ -55,7 +49,7 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <h2 className="eyebrow !text-white/60">Contact</h2>
+          <h2 className="eyebrow !text-white/75">Contact</h2>
           <ul className="mt-4 space-y-2 text-sm text-white/85">
             {business.phone && (
               <li>
@@ -90,6 +84,7 @@ export function Footer() {
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-5">
             <p>© {new Date().getFullYear()} {business.name}. Prices on request.</p>
             <nav aria-label="Legal" className="flex gap-4">
+              <Link href="/resources" className="hover:text-white">Guides and advice</Link>
               <Link href="/terms" className="hover:text-white">Terms and Conditions</Link>
               <Link href="/privacy" className="hover:text-white">Privacy Policy</Link>
             </nav>

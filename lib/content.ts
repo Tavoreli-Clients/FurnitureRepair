@@ -29,12 +29,14 @@ const Business = z.object({
   }),
 });
 
-const Category = z.object({ slug: z.string(), name: z.string() });
+const Category = z.object({ slug: z.string(), name: z.string(), intro: z.string().optional() });
 const Department = z.object({
   slug: z.string(),
   name: z.string(),
   intro: z.string(),
   cover: z.string().optional(),
+  seoTitle: z.string().optional(),
+  seoDescription: z.string().optional(),
   categories: z.array(Category).min(1),
 });
 
@@ -47,6 +49,11 @@ const Product = z.object({
   imageSource: z.enum(["client", "illustration", "catalogue", "render", "stock"]),
   summary: z.string(),
   has3d: z.boolean().default(false),
+  /** Optional, only when confirmed: shown on the page and used in Product/Offer structured data. */
+  priceKES: z.number().positive().optional(),
+  dimensions: z.string().optional(),
+  materials: z.string().optional(),
+  photoNote: z.string().optional(),
 });
 
 export type Business = z.infer<typeof Business>;

@@ -1,0 +1,13 @@
+{
+  "_readme": "Location landing pages. A page is only built and listed in the sitemap when confirmed is true AND intro has real, location-specific information (for example where you collect from, typical delivery days, neighbourhoods you have worked in). Never add a town you don't serve. Confirmed areas also feed areaServed in the LocalBusiness structured data.",
+  "locations": [
+    {
+      "slug": "nairobi",
+      "name": "Nairobi",
+      "confirmed": false,
+      "intro": null,
+      "neighbourhoods": [],
+      "notes": "Waiting for Denis to confirm the workshop location and the areas served."
+    }
+  ]
+}

@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { PageHeader } from "@/components/PageHeader";
 import { ShopBrowser } from "@/components/ShopBrowser";
 import { departments, products } from "@/lib/content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Shop furniture",
   description: "Sofas, recliners, dining sets, beds, office, storage, outdoor furniture and curtains, made to order. Ask for a price on WhatsApp.",
-  alternates: { canonical: "/shop" },
-};
+  path: "/shop",
+});
 
 export default function ShopPage() {
   return (

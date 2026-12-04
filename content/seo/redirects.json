@@ -1,0 +1,15 @@
+{
+  "_readme": "Permanent (301) redirects. When a page moves or a product is renamed, add { \"from\": \"/old-path\", \"to\": \"/new-path\" } here so old links and search results keep working.",
+  "redirects": [
+    { "from": "/shop/sofas", "to": "/shop/living-room/standard-sofas" },
+    { "from": "/shop/recliners", "to": "/shop/living-room/recliner-sofas" },
+    { "from": "/shop/curtains", "to": "/shop/soft-furnishings/curtains" },
+    { "from": "/shop/beds", "to": "/shop/bedroom" },
+    { "from": "/shop/dining", "to": "/shop/dining-room" },
+    { "from": "/blog", "to": "/resources" },
+    { "from": "/blog/:slug", "to": "/resources/:slug" },
+    { "from": "/sofa-repair", "to": "/services/sofa-repair-upholstery" },
+    { "from": "/recliner-repair", "to": "/services/recliner-repair" },
+    { "from": "/custom-furniture", "to": "/services/custom-furniture" }
+  ]
+}

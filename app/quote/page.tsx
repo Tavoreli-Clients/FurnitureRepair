@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { PageHeader } from "@/components/PageHeader";
 import { QuoteWizard } from "@/components/QuoteWizard";
 import { SERVICES } from "@/lib/services";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Get a repair quote",
   description: "Tell us what needs fixing, add photos of your furniture, and we'll reply on WhatsApp with what it needs and a price.",
-  alternates: { canonical: "/quote" },
-};
+  path: "/quote",
+});
 
 export default function QuotePage() {
   return (

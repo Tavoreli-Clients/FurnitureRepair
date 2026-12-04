@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Image from "next/image";
 import { PageHeader } from "@/components/PageHeader";
 import { CURTAIN_FABRICS, CURTAIN_STYLES, MATERIALS } from "@/components/Swatches";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { waLink } from "@/lib/whatsapp";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Materials: fabrics, leathers, wood finishes and curtains",
   description: "Upholstery fabrics, leathers, wood finishes, curtain fabrics and curtain styles we work with. Ask to see real samples on WhatsApp.",
-  alternates: { canonical: "/materials" },
-};
+  path: "/materials",
+});
 
 export default function MaterialsPage() {
   return (

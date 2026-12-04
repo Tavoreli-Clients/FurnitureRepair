@@ -11,6 +11,10 @@ import { MATERIALS } from "@/components/Swatches";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { beforeAfterPairs, business, departmentCover, departments, products, productsIn } from "@/lib/content";
 import { waLink } from "@/lib/whatsapp";
+import { JsonLd } from "@/components/JsonLd";
+import { pageMeta, seo, webPageLd } from "@/lib/seo";
+
+export const metadata = pageMeta({ title: seo.defaultTitle, description: seo.defaultDescription, path: "/", absoluteTitle: true });
 
 const STEPS = [
   { icon: Camera, title: "Choose or send photos", text: "Pick a piece from the catalogue, design one in 3D, or send photos of the furniture you want repaired." },
@@ -43,20 +47,10 @@ export default function Home() {
     { label: "Curtains and fabrics", products: productsIn("soft-furnishings") },
   ];
 
-  const org = {
-    "@context": "https://schema.org",
-    "@type": "FurnitureStore",
-    name: business.name,
-    url: business.siteUrl,
-    logo: `${business.siteUrl}/media/brand/furniture-repair-logo-transparent.png`,
-    ...(business.phone ? { telephone: `+${business.phoneIntl}` } : {}),
-    ...(business.email ? { email: business.email } : {}),
-    ...(business.addressLine ? { address: business.addressLine } : {}),
-  };
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(org) }} />
+      <JsonLd data={webPageLd({ path: "/", name: seo.defaultTitle, description: seo.defaultDescription })} />
       {/* Hero: approved film, unchanged, with the headline overlaid on the left */}
       <section className="relative h-[92svh] min-h-[560px] overflow-hidden bg-charcoal text-white">
         <HeroFilm />

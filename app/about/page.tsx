@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { Box, Hammer, Scissors, Sofa } from "lucide-react";
@@ -6,11 +7,11 @@ import { LoopClip } from "@/components/LoopClip";
 import { PageHeader } from "@/components/PageHeader";
 import { Sofa3DPreview } from "@/components/studio/Sofa3DPreview";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "About us",
   description: "Furniture Repair makes new furniture to order and repairs, restores and reupholsters the furniture you already own.",
-  alternates: { canonical: "/about" },
-};
+  path: "/about",
+});
 
 const WHAT = [
   { icon: Sofa, title: "New furniture, made to order", text: "Sofas, recliners, beds, dining sets, office and outdoor pieces, built to your size, fabric and colour." },

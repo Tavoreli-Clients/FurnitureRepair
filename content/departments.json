@@ -8,49 +8,62 @@
       "categories": [
         {
           "slug": "standard-sofas",
-          "name": "Standard sofas"
+          "name": "Standard sofas",
+          "intro": "Two-seater, three-seater and full sofa sets in fabric, velvet or leather. Every sofa is built to order, so you choose the size, the arm style, the fabric and the colour."
         },
         {
           "slug": "l-shaped-sofas",
-          "name": "L-shaped sofas"
+          "name": "L-shaped sofas",
+          "intro": "L-shaped corner sofas that make the most of a corner and seat the whole family. Tell us which side the chaise or corner should be on, and the length of each side."
         },
         {
           "slug": "u-shaped-sectionals",
-          "name": "U-shaped sectionals"
+          "name": "U-shaped sectionals",
+          "intro": "Large U-shaped sectionals for open living rooms and family spaces. Tell us the length of each side and the size of the room."
         },
         {
           "slug": "modular-sofas",
-          "name": "Modular sofas"
+          "name": "Modular sofas",
+          "intro": "Modular sofas built from separate units you can rearrange. Choose the number of seats, corners and chaises to suit your room."
         },
         {
           "slug": "sofa-beds",
-          "name": "Sofa beds"
+          "name": "Sofa beds",
+          "intro": "Sofa beds and daybeds for guest rooms and small spaces, so the room works as a lounge by day and a bedroom at night."
         },
         {
           "slug": "recliner-sofas",
-          "name": "Recliners"
+          "name": "Recliners",
+          "intro": "Single recliners, recliner two-seaters and three-seaters, with or without consoles and cup holders, in leather, suede or fabric. We also repair recliner mechanisms."
         },
         {
           "slug": "armchairs",
-          "name": "Armchairs"
+          "name": "Armchairs",
+          "intro": "Armchairs for reading corners, bedrooms and living rooms, upholstered in the fabric of your choice to match or contrast with your sofa."
         },
         {
           "slug": "accent-chairs",
-          "name": "Accent chairs"
+          "name": "Accent chairs",
+          "intro": "Statement accent chairs in velvet, bouclé, leather and patterned fabrics to add colour to a living room or bedroom."
         },
         {
           "slug": "ottomans",
-          "name": "Ottomans"
+          "name": "Ottomans",
+          "intro": "Ottomans, poufs and footstools, including tufted and storage ottomans, made in fabric or leather to match your seating."
         },
         {
           "slug": "coffee-tables",
-          "name": "Coffee tables"
+          "name": "Coffee tables",
+          "intro": "Coffee tables and centre tables in solid wood, marble and glass, sized to sit comfortably in front of your sofa."
         },
         {
           "slug": "tv-stands",
-          "name": "TV stands"
+          "name": "TV stands",
+          "intro": "TV stands and media units with storage for your devices, in wood finishes that match the rest of the room."
         }
-      ]
+      ],
+      "seoTitle": "Living room furniture: sofas, recliners, chairs and tables",
+      "seoDescription": "Sofas, sectionals, recliners, armchairs, coffee tables and TV units made to order in your size, fabric and colour. Send a photo on WhatsApp for a price."
     },
     {
       "slug": "dining-room",
@@ -60,21 +73,27 @@
       "categories": [
         {
           "slug": "dining-sets",
-          "name": "Dining sets"
+          "name": "Dining sets",
+          "intro": "Dining sets for four, six, eight or more, in solid wood, marble and glass, with upholstered or wooden chairs. Choose the table shape, finish and chair fabric."
         },
         {
           "slug": "dining-chairs",
-          "name": "Dining chairs"
+          "name": "Dining chairs",
+          "intro": "Dining chairs sold on their own, in wood or upholstered, to complete a set or replace worn chairs."
         },
         {
           "slug": "bar-stools",
-          "name": "Bar stools"
+          "name": "Bar stools",
+          "intro": "Bar and counter stools for kitchen islands and home bars, in wood, metal and upholstered seats."
         },
         {
           "slug": "sideboards",
-          "name": "Sideboards"
+          "name": "Sideboards",
+          "intro": "Sideboards, buffets and credenzas for the dining room, with drawers and cupboards for dinnerware and linen."
         }
-      ]
+      ],
+      "seoTitle": "Dining room furniture: tables, chairs and sideboards",
+      "seoDescription": "Dining sets, dining chairs, bar stools and sideboards made to order in the wood, fabric and finish you choose. Send a photo on WhatsApp for a price."
     },
     {
       "slug": "bedroom",
@@ -84,33 +103,42 @@
       "categories": [
         {
           "slug": "upholstered-beds",
-          "name": "Upholstered beds"
+          "name": "Upholstered beds",
+          "intro": "Upholstered beds with padded and tufted headboards in velvet, suede and fabric, made in standard and custom bed sizes."
         },
         {
           "slug": "wooden-beds",
-          "name": "Wooden beds"
+          "name": "Wooden beds",
+          "intro": "Solid wood and wood-panelled beds in a range of finishes, from simple frames to carved and panelled designs."
         },
         {
           "slug": "headboards",
-          "name": "Headboards"
+          "name": "Headboards",
+          "intro": "Statement headboards and beds with tall, padded or panelled headboards."
         },
         {
           "slug": "bedside-tables",
-          "name": "Bedside tables"
+          "name": "Bedside tables",
+          "intro": "Bedside tables and nightstands with drawers, made to match your bed."
         },
         {
           "slug": "wardrobes",
-          "name": "Wardrobes"
+          "name": "Wardrobes",
+          "intro": "Wardrobes and fitted closets with hanging space, shelves and drawers, sized to your wall."
         },
         {
           "slug": "dressers",
-          "name": "Dressers"
+          "name": "Dressers",
+          "intro": "Dressers with drawers for bedroom storage, in wood finishes and painted colours."
         },
         {
           "slug": "dressing-tables",
-          "name": "Dressing tables"
+          "name": "Dressing tables",
+          "intro": "Dressing tables and vanities with mirrors, drawers and matching stools."
         }
-      ]
+      ],
+      "seoTitle": "Bedroom furniture: beds, headboards, wardrobes and dressers",
+      "seoDescription": "Upholstered and wooden beds, headboards, bedside tables, wardrobes, dressers and dressing tables made to fit your room. Ask for a price on WhatsApp."
     },
     {
       "slug": "office",
@@ -120,29 +148,37 @@
       "categories": [
         {
           "slug": "executive-desks",
-          "name": "Executive desks"
+          "name": "Executive desks",
+          "intro": "Executive desks and home-office desks in wood finishes, with drawers and cable space."
         },
         {
           "slug": "office-chairs",
-          "name": "Office chairs"
+          "name": "Office chairs",
+          "intro": "Office chairs for desks and workstations, plus reupholstery of worn office seating."
         },
         {
           "slug": "visitor-chairs",
-          "name": "Visitor chairs"
+          "name": "Visitor chairs",
+          "intro": "Visitor and waiting-area chairs for offices, reception areas and clinics."
         },
         {
           "slug": "conference-tables",
-          "name": "Conference tables"
+          "name": "Conference tables",
+          "intro": "Conference and meeting tables for boardrooms of any size."
         },
         {
           "slug": "reception-desks",
-          "name": "Reception desks"
+          "name": "Reception desks",
+          "intro": "Reception desks and front counters for offices, salons, clinics and showrooms."
         },
         {
           "slug": "office-storage",
-          "name": "Office storage"
+          "name": "Office storage",
+          "intro": "Office storage cabinets, filing cupboards and shelving."
         }
-      ]
+      ],
+      "seoTitle": "Office furniture: desks, office chairs and conference tables",
+      "seoDescription": "Executive desks, office and visitor chairs, conference tables, reception desks and office storage for offices and home studies. Ask for a price on WhatsApp."
     },
     {
       "slug": "storage",
@@ -152,25 +188,32 @@
       "categories": [
         {
           "slug": "bookshelves",
-          "name": "Bookshelves"
+          "name": "Bookshelves",
+          "intro": "Bookshelves and bookcases, freestanding or built in, in wood finishes."
         },
         {
           "slug": "display-units",
-          "name": "Display units"
+          "name": "Display units",
+          "intro": "Display cabinets and glass-fronted china cabinets for dinnerware, books and collections."
         },
         {
           "slug": "shoe-racks",
-          "name": "Shoe racks"
+          "name": "Shoe racks",
+          "intro": "Shoe racks and shoe cabinets for entryways and bedrooms."
         },
         {
           "slug": "chests-of-drawers",
-          "name": "Chests of drawers"
+          "name": "Chests of drawers",
+          "intro": "Chests of drawers in wood finishes, from compact three-drawer units to tall chests."
         },
         {
           "slug": "wall-units",
-          "name": "Wall units"
+          "name": "Wall units",
+          "intro": "Wall units that combine TV space, shelves and cupboards along one wall."
         }
-      ]
+      ],
+      "seoTitle": "Storage furniture: bookshelves, cabinets, shoe racks and drawers",
+      "seoDescription": "Bookshelves, display cabinets, shoe racks, chests of drawers and wall units made to order. Ask for a price on WhatsApp."
     },
     {
       "slug": "outdoor",
@@ -180,17 +223,22 @@
       "categories": [
         {
           "slug": "patio-sets",
-          "name": "Patio sets"
+          "name": "Patio sets",
+          "intro": "Patio sets of chairs, sofas and tables for verandas, balconies and gardens."
         },
         {
           "slug": "garden-chairs",
-          "name": "Garden chairs"
+          "name": "Garden chairs",
+          "intro": "Garden chairs and loungers for lawns, patios and balconies."
         },
         {
           "slug": "benches",
-          "name": "Benches"
+          "name": "Benches",
+          "intro": "Benches for gardens, entryways and the foot of the bed, in wood or upholstered."
         }
-      ]
+      ],
+      "seoTitle": "Outdoor furniture: patio sets, garden chairs and benches",
+      "seoDescription": "Patio sets, garden chairs and benches for verandas, balconies and lawns. Ask for a price on WhatsApp."
     },
     {
       "slug": "soft-furnishings",
@@ -200,21 +248,27 @@
       "categories": [
         {
           "slug": "curtains",
-          "name": "Curtains"
+          "name": "Curtains",
+          "intro": "Curtains and sheers made to measure, in blackout, lined and decorative fabrics, with the heading style you choose."
         },
         {
           "slug": "blinds",
-          "name": "Blinds"
+          "name": "Blinds",
+          "intro": "Window blinds, including roller, Roman and slatted blinds, for homes and offices."
         },
         {
           "slug": "cushions",
-          "name": "Cushions"
+          "name": "Cushions",
+          "intro": "Scatter cushions and cushion covers made to match your sofa, curtains and bedding."
         },
         {
           "slug": "upholstery-fabrics",
-          "name": "Upholstery fabrics"
+          "name": "Upholstery fabrics",
+          "intro": "Upholstery fabrics and leathers for new furniture and for reupholstering the furniture you already own."
         }
-      ]
+      ],
+      "seoTitle": "Curtains, blinds, cushions and upholstery fabrics",
+      "seoDescription": "Curtains and sheers, blinds, scatter cushions and upholstery fabrics, made to match your furniture and windows. Ask for a price on WhatsApp."
     },
     {
       "slug": "custom-furniture",
@@ -224,13 +278,18 @@
       "categories": [
         {
           "slug": "custom-sofas",
-          "name": "Custom sofas"
+          "name": "Custom sofas",
+          "intro": "Sofas designed with you, in the shape, size, fabric and colour you choose. Start in the 3D studio or send a photo."
         },
         {
           "slug": "custom-pieces",
-          "name": "Other custom pieces"
+          "name": "Other custom pieces",
+          "intro": "Beds, dining sets, cabinets and other pieces made to your design and measurements."
         }
-      ]
+      ],
+      "seoTitle": "Custom sofas and furniture designs to order",
+      "seoDescription": "Custom sofas, beds, dining sets and other pieces made to your size, fabric and colour. Send a photo or design it in 3D, then ask for a price on WhatsApp."
     }
-  ]
+  ],
+  "_readme": "seoTitle/seoDescription set the search title and description of each department page; intro on a category is shown on its page and used as its search description."
 }

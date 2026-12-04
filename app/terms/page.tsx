@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { LegalPage } from "@/components/LegalPage";
 import { business } from "@/lib/content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Terms and Conditions",
   description: "Terms and conditions for buying furniture and using the repair, restoration, reupholstery, cleaning and curtain services of Furniture Repair.",
-  alternates: { canonical: "/terms" },
-};
+  path: "/terms",
+});
 
 export default function TermsPage() {
   const contact = [business.phone && `phone or WhatsApp ${business.phone}`, business.email && `email ${business.email}`].filter(Boolean).join(", or ");

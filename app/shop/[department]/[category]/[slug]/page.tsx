@@ -9,6 +9,8 @@ import { ShareButton } from "@/components/ShareButton";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { business, getProduct, products } from "@/lib/content";
 import { productMessage, SITE_URL, waLink } from "@/lib/whatsapp";
+import { JsonLd } from "@/components/JsonLd";
+import { abs, isNoindexProduct, ORG_ID, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -21,12 +23,14 @@ export async function generateMetadata({ params }: PageProps<"/shop/[department]
   const p = getProduct(slug);
   if (!p) return {};
   const img = p.resolvedImages[0];
-  return {
-    title: p.name,
-    description: `${p.summary} Made to order. Ask for a price on WhatsApp.`,
-    alternates: { canonical: p.href },
-    openGraph: { title: p.name, description: p.summary, images: img ? [{ url: img.src }] : undefined },
-  };
+  return pageMeta({
+    title: `${p.name} | ${p.categoryName}`,
+    description: p.imageSource === "stock" ? p.summary : `${p.summary} Made to order. Ask for a price on WhatsApp.`,
+    path: p.href,
+    image: img?.src,
+    imageAlt: img?.alt,
+    noindex: isNoindexProduct(p),
+  });
 }
 
 export default async function ProductPage({ params }: PageProps<"/shop/[department]/[category]/[slug]">) {
@@ -36,22 +40,38 @@ export default async function ProductPage({ params }: PageProps<"/shop/[departme
 
   const url = `${SITE_URL}${p.href}`;
   const order = waLink(productMessage(p.name, url));
-  const related = products.filter((x) => x.department === p.department && x.slug !== p.slug).slice(0, 4);
+  const sameCat = products.filter((x) => x.category === p.category && x.slug !== p.slug);
+  const sameDep = products.filter((x) => x.department === p.department && x.category !== p.category);
+  const related = [...sameCat.filter((x) => x.imageSource !== "stock"), ...sameCat.filter((x) => x.imageSource === "stock"), ...sameDep].slice(0, 4);
 
-  const jsonLd = {
+  const crumbsLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Shop", item: `${SITE_URL}/shop` },
       { "@type": "ListItem", position: 2, name: p.departmentName, item: `${SITE_URL}/shop/${p.department}` },
       { "@type": "ListItem", position: 3, name: p.categoryName, item: `${SITE_URL}/shop/${p.department}/${p.category}` },
-      { "@type": "ListItem", position: 4, name: p.name, item: url },
+      { "@type": "ListItem", position: 4, name: p.name },
     ],
   };
+  // Product + Offer only when a confirmed price exists (no invented prices, stock or ratings).
+  const productLd = p.priceKES
+    ? {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        name: p.name,
+        description: p.summary,
+        image: p.resolvedImages.map((i) => abs(i.src)),
+        category: p.categoryName,
+        ...(p.materials ? { material: p.materials } : {}),
+        brand: { "@type": "Brand", name: business.name },
+        offers: { "@type": "Offer", price: p.priceKES, priceCurrency: "KES", url, seller: { "@id": ORG_ID } },
+      }
+    : null;
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <JsonLd data={productLd ? [crumbsLd, productLd] : crumbsLd} />
       <section className="container-x pb-16 pt-[104px]">
         <Breadcrumbs
           items={[
@@ -67,7 +87,9 @@ export default async function ProductPage({ params }: PageProps<"/shop/[departme
             <p className="eyebrow">{p.categoryName}</p>
             <h1 className="mt-2 text-4xl font-semibold leading-tight">{p.name}</h1>
             <p className="mt-4 text-lg leading-relaxed text-stone">{p.summary}</p>
-            <p className="mt-6 text-xl font-bold text-crimson">Price on request</p>
+            <p className="mt-6 text-xl font-bold text-crimson">
+              {p.priceKES ? `KES ${p.priceKES.toLocaleString("en-KE")}` : "Price on request"}
+            </p>
 
             <div className="mt-6 grid gap-3">
               <a href={order} target="_blank" rel="noopener" className="btn btn-primary">
@@ -95,8 +117,14 @@ export default async function ProductPage({ params }: PageProps<"/shop/[departme
             <dl className="mt-8 divide-y divide-line border-y border-line text-sm">
               <div className="flex justify-between gap-4 py-3">
                 <dt className="text-stone">Size</dt>
-                <dd className="text-right font-semibold">Made to your measurements</dd>
+                <dd className="text-right font-semibold">{p.dimensions ?? "Made to your measurements"}</dd>
               </div>
+              {p.materials && (
+                <div className="flex justify-between gap-4 py-3">
+                  <dt className="text-stone">Materials</dt>
+                  <dd className="text-right font-semibold">{p.materials}</dd>
+                </div>
+              )}
               <div className="flex justify-between gap-4 py-3">
                 <dt className="text-stone">Fabric, colour and finish</dt>
                 <dd className="text-right font-semibold">Your choice, agreed with us</dd>
@@ -144,12 +172,16 @@ export default async function ProductPage({ params }: PageProps<"/shop/[departme
       {related.length > 0 && (
         <section className="border-t border-line bg-white py-16">
           <div className="container-x">
-            <h2 className="text-3xl font-semibold">More from {p.departmentName.toLowerCase()}</h2>
+            <h2 className="text-3xl font-semibold">Similar {p.categoryName.toLowerCase()}</h2>
             <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4 md:gap-x-6">
               {related.map((r) => (
                 <ProductCard key={r.slug} product={r} />
               ))}
             </div>
+            <p className="mt-10 text-stone">
+              See all <Link href={`/shop/${p.department}/${p.category}`} className="font-semibold text-crimson underline-offset-4 hover:underline">{p.categoryName.toLowerCase()}</Link>, or read about our{" "}
+              <Link href="/services/custom-furniture" className="font-semibold text-crimson underline-offset-4 hover:underline">custom furniture service</Link>.
+            </p>
           </div>
         </section>
       )}

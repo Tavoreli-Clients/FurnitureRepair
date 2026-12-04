@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { LegalPage } from "@/components/LegalPage";
 import { business } from "@/lib/content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Privacy Policy",
   description: "How Furniture Repair collects, uses and protects your personal data under the Kenya Data Protection Act, 2019.",
-  alternates: { canonical: "/privacy" },
-};
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   const contact = [business.phone && `phone or WhatsApp ${business.phone}`, business.email && `email ${business.email}`].filter(Boolean).join(", or ");

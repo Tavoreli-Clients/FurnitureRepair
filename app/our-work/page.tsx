@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { LoopClip } from "@/components/LoopClip";
 import { PageHeader } from "@/components/PageHeader";
 import { Testimonials } from "@/components/Testimonials";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Our work",
   description: "Photos and videos of furniture made, repaired and delivered by our workshop.",
-  alternates: { canonical: "/our-work" },
-};
+  path: "/our-work",
+});
 
 const PHOTOS = [
   ["sectional-black-leather", "Black leather recliner sectional"],

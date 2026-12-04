@@ -4,7 +4,8 @@ import { AskPanel } from "@/components/AskPanel";
 import { CategoryPills } from "@/components/CategoryPills";
 import { PageHeader } from "@/components/PageHeader";
 import { ProductCard } from "@/components/ProductCard";
-import { departments, getDepartment, productsIn } from "@/lib/content";
+import { departmentCover, departments, getDepartment, productsIn } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -16,7 +17,12 @@ export async function generateMetadata({ params }: PageProps<"/shop/[department]
   const { department } = await params;
   const dep = getDepartment(department);
   if (!dep) return {};
-  return { title: `${dep.name} furniture`, description: dep.intro, alternates: { canonical: `/shop/${dep.slug}` } };
+  return pageMeta({
+    title: dep.seoTitle ?? `${dep.name} furniture`,
+    description: dep.seoDescription ?? dep.intro,
+    path: `/shop/${dep.slug}`,
+    image: departmentCover(dep.slug)?.src,
+  });
 }
 
 export default async function DepartmentPage({ params }: PageProps<"/shop/[department]">) {

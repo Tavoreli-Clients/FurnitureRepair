@@ -5,6 +5,7 @@ import { CategoryPills } from "@/components/CategoryPills";
 import { PageHeader } from "@/components/PageHeader";
 import { ProductCard } from "@/components/ProductCard";
 import { departments, getDepartment, productsIn } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -22,11 +23,13 @@ export async function generateMetadata({ params }: PageProps<"/shop/[department]
   const { department, category } = await params;
   const f = find(department, category);
   if (!f) return {};
-  return {
-    title: f.cat.name,
-    description: `${f.cat.name} made to order in your choice of fabric, colour and finish. Ask for a price on WhatsApp.`,
-    alternates: { canonical: `/shop/${f.dep.slug}/${f.cat.slug}` },
-  };
+  const first = productsIn(f.dep.slug, f.cat.slug)[0]?.resolvedImages[0];
+  return pageMeta({
+    title: `${f.cat.name} made to order`,
+    description: f.cat.intro ?? `${f.cat.name} made to order in your choice of fabric, colour and finish. Ask for a price on WhatsApp.`,
+    path: `/shop/${f.dep.slug}/${f.cat.slug}`,
+    image: first?.src,
+  });
 }
 
 export default async function CategoryPage({ params }: PageProps<"/shop/[department]/[category]">) {
@@ -39,6 +42,7 @@ export default async function CategoryPage({ params }: PageProps<"/shop/[departm
       <PageHeader
         eyebrow={f.dep.name}
         title={f.cat.name}
+        intro={f.cat.intro}
         crumbs={[
           { href: "/", label: "Home" },
           { href: "/shop", label: "Shop" },
@@ -49,6 +53,7 @@ export default async function CategoryPage({ params }: PageProps<"/shop/[departm
         <CategoryPills department={f.dep} active={f.cat.slug} />
       </PageHeader>
       <section className="container-x py-12">
+        <h2 className="sr-only">{f.cat.name} designs</h2>
         {list.length > 0 && (
           <div className="grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 md:gap-x-6 lg:grid-cols-4">
             {list.map((p, i) => (
