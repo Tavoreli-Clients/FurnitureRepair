@@ -1,0 +1,49 @@
+import type { Metadata, Viewport } from "next";
+import { Fraunces, Manrope } from "next/font/google";
+import "./globals.css";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { WhatsAppFab } from "@/components/WhatsAppFab";
+import { business, departments } from "@/lib/content";
+import { waLink } from "@/lib/whatsapp";
+
+const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"], display: "swap" });
+const manrope = Manrope({ variable: "--font-manrope", subsets: ["latin"], display: "swap" });
+
+export const metadata: Metadata = {
+  metadataBase: new URL(business.siteUrl),
+  title: {
+    default: "Furniture Repair | New furniture, repair, restoration and reupholstery",
+    template: "%s | Furniture Repair",
+  },
+  description:
+    "Shop sofas, recliners, dining sets, beds and more made to order, or get your furniture repaired, restored and reupholstered. Ask for a price on WhatsApp.",
+  openGraph: {
+    type: "website",
+    siteName: "Furniture Repair",
+    images: [{ url: "/media/hero/hero-poster.webp", width: 1280, height: 720 }],
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#1b4f72",
+};
+
+export default function RootLayout({ children }: LayoutProps<"/">) {
+  const deps = departments.map((d) => ({ slug: d.slug, name: d.name, categories: d.categories }));
+  return (
+    <html lang="en-KE" className={`${fraunces.variable} ${manrope.variable}`}>
+      <body className="flex min-h-screen flex-col">
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:bg-white focus:p-3">
+          Skip to content
+        </a>
+        <Header departments={deps} waHref={waLink("Hello Furniture Repair, I'd like to ask about your furniture and services.")} />
+        <main id="main" className="flex-1">
+          {children}
+        </main>
+        <Footer />
+        <WhatsAppFab />
+      </body>
+    </html>
+  );
+}

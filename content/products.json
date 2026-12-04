@@ -1,0 +1,894 @@
+{
+  "products": [
+    {
+      "slug": "tufted-brown-sofa-set",
+      "name": "Tufted Brown Sofa Set",
+      "department": "living-room",
+      "category": "standard-sofas",
+      "images": [
+        "client/sofa-set-tufted-brown"
+      ],
+      "imageSource": "client",
+      "summary": "A classic button-tufted sofa set in warm brown, made for a formal living room.",
+      "has3d": false
+    },
+    {
+      "slug": "black-leather-sectional",
+      "name": "Black Leather Sectional",
+      "department": "living-room",
+      "category": "l-shaped-sofas",
+      "images": [
+        "client/sectional-black-leather"
+      ],
+      "imageSource": "client",
+      "summary": "A corner recliner sectional in black leather-look upholstery, from the workshop's own photos.",
+      "has3d": false
+    },
+    {
+      "slug": "brown-fabric-sectional",
+      "name": "Brown Fabric Sectional",
+      "department": "living-room",
+      "category": "l-shaped-sofas",
+      "images": [
+        "client/sectional-brown-fabric"
+      ],
+      "imageSource": "client",
+      "summary": "A large corner recliner sectional in brown fabric, from the workshop's own photos.",
+      "has3d": false
+    },
+    {
+      "slug": "beige-u-shaped-sectional",
+      "name": "Beige U-Shaped Sectional",
+      "department": "living-room",
+      "category": "u-shaped-sectionals",
+      "images": [
+        "products/u-shaped-sectional"
+      ],
+      "imageSource": "illustration",
+      "summary": "A generous U-shaped sectional for big families and long evenings.",
+      "has3d": false
+    },
+    {
+      "slug": "navy-sofa-bed",
+      "name": "Navy Sofa Bed",
+      "department": "living-room",
+      "category": "sofa-beds",
+      "images": [
+        "products/sofa-bed"
+      ],
+      "imageSource": "illustration",
+      "summary": "A sofa by day that opens into a bed for guests.",
+      "has3d": false
+    },
+    {
+      "slug": "grey-2-seater-recliner",
+      "name": "Grey 2-Seater Recliner with Console",
+      "department": "living-room",
+      "category": "recliner-sofas",
+      "images": [
+        "client/recliner-grey-2-seater-console"
+      ],
+      "imageSource": "client",
+      "summary": "Two reclining seats with a centre console, in grey upholstery.",
+      "has3d": false
+    },
+    {
+      "slug": "brown-2-seater-recliner",
+      "name": "Brown 2-Seater Recliner with Console",
+      "department": "living-room",
+      "category": "recliner-sofas",
+      "images": [
+        "client/recliner-brown-2-seater-console"
+      ],
+      "imageSource": "client",
+      "summary": "Two reclining seats with a centre console, in rich brown upholstery.",
+      "has3d": false
+    },
+    {
+      "slug": "grey-3-seater-recliner",
+      "name": "Grey 3-Seater Recliner",
+      "department": "living-room",
+      "category": "recliner-sofas",
+      "images": [
+        "client/recliner-grey-3-seater"
+      ],
+      "imageSource": "client",
+      "summary": "A three-seat recliner sofa in grey, built for family movie nights.",
+      "has3d": false
+    },
+    {
+      "slug": "grey-single-recliner",
+      "name": "Grey Single Recliner",
+      "department": "living-room",
+      "category": "recliner-sofas",
+      "images": [
+        "client/recliner-grey-single-1",
+        "client/recliner-grey-single-2"
+      ],
+      "imageSource": "client",
+      "summary": "A single reclining armchair in grey, shown upright and reclined.",
+      "has3d": false
+    },
+    {
+      "slug": "cream-fabric-recliner",
+      "name": "Cream Fabric Recliner",
+      "department": "living-room",
+      "category": "recliner-sofas",
+      "images": [
+        "client/recliner-cream-fabric"
+      ],
+      "imageSource": "client",
+      "summary": "A reclining seat in soft cream fabric.",
+      "has3d": false
+    },
+    {
+      "slug": "brown-patterned-armchairs",
+      "name": "Brown Patterned Armchairs",
+      "department": "living-room",
+      "category": "armchairs",
+      "images": [
+        "client/armchairs-tufted-pair"
+      ],
+      "imageSource": "client",
+      "summary": "A pair of rounded armchairs in brown patterned fabric with cream piping.",
+      "has3d": false
+    },
+    {
+      "slug": "emerald-velvet-accent-chair",
+      "name": "Emerald Velvet Accent Chair",
+      "department": "living-room",
+      "category": "accent-chairs",
+      "images": [
+        "products/accent-chair-velvet"
+      ],
+      "imageSource": "illustration",
+      "summary": "A rounded accent chair in emerald velvet on slim wooden legs.",
+      "has3d": false
+    },
+    {
+      "slug": "tufted-leather-ottoman",
+      "name": "Tufted Leather Ottoman",
+      "department": "living-room",
+      "category": "ottomans",
+      "images": [
+        "products/ottoman-tufted"
+      ],
+      "imageSource": "illustration",
+      "summary": "A round button-tufted ottoman that works as a footrest or extra seat.",
+      "has3d": false
+    },
+    {
+      "slug": "mahogany-coffee-table",
+      "name": "Mahogany Coffee Table",
+      "department": "living-room",
+      "category": "coffee-tables",
+      "images": [
+        "products/coffee-table-mahogany"
+      ],
+      "imageSource": "illustration",
+      "summary": "A low coffee table in a mahogany finish, with a shelf underneath.",
+      "has3d": false
+    },
+    {
+      "slug": "walnut-tv-stand",
+      "name": "Walnut TV Stand",
+      "department": "living-room",
+      "category": "tv-stands",
+      "images": [
+        "products/tv-stand-walnut"
+      ],
+      "imageSource": "illustration",
+      "summary": "A long, low TV stand with closed cabinets and an open shelf.",
+      "has3d": false
+    },
+    {
+      "slug": "carved-wood-dining-set",
+      "name": "Carved Wood Dining Set",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "client/dining-carved-mahogany"
+      ],
+      "imageSource": "client",
+      "summary": "Carved dark wood chairs with cream upholstery around a matching table.",
+      "has3d": false
+    },
+    {
+      "slug": "solid-wood-dining-set",
+      "name": "Solid Wood Dining Set",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "client/dining-solid-wood-6"
+      ],
+      "imageSource": "client",
+      "summary": "A solid wood dining table with tall, slatted wooden chairs and cushioned seats.",
+      "has3d": false
+    },
+    {
+      "slug": "round-dining-set",
+      "name": "Round Dining Set",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "client/dining-round-4"
+      ],
+      "imageSource": "client",
+      "summary": "A round wooden dining table with cream upholstered chairs, for smaller rooms.",
+      "has3d": false
+    },
+    {
+      "slug": "marble-and-gold-dining-set",
+      "name": "Marble and Gold Dining Set",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "client/dining-marble-gold"
+      ],
+      "imageSource": "client",
+      "summary": "A marble-look table top on a gold-tone base, with navy velvet chairs.",
+      "has3d": false
+    },
+    {
+      "slug": "cream-upholstered-dining-chair",
+      "name": "Cream Upholstered Dining Chair",
+      "department": "dining-room",
+      "category": "dining-chairs",
+      "images": [
+        "products/dining-chair-upholstered"
+      ],
+      "imageSource": "illustration",
+      "summary": "A padded dining chair in cream fabric on dark wooden legs.",
+      "has3d": false
+    },
+    {
+      "slug": "charcoal-bar-stools",
+      "name": "Charcoal Bar Stools",
+      "department": "dining-room",
+      "category": "bar-stools",
+      "images": [
+        "products/bar-stools"
+      ],
+      "imageSource": "illustration",
+      "summary": "Counter-height stools with padded seats and metal footrests.",
+      "has3d": false
+    },
+    {
+      "slug": "mahogany-sideboard",
+      "name": "Mahogany Sideboard",
+      "department": "dining-room",
+      "category": "sideboards",
+      "images": [
+        "products/sideboard"
+      ],
+      "imageSource": "illustration",
+      "summary": "A four-door sideboard for dinnerware and serving pieces.",
+      "has3d": false
+    },
+    {
+      "slug": "grey-upholstered-bed",
+      "name": "Grey Upholstered Bed",
+      "department": "bedroom",
+      "category": "upholstered-beds",
+      "images": [
+        "products/bed-upholstered-grey"
+      ],
+      "imageSource": "illustration",
+      "summary": "A padded headboard and frame in charcoal grey fabric on wooden legs.",
+      "has3d": false
+    },
+    {
+      "slug": "tufted-leather-bed",
+      "name": "Tufted Leather Bed",
+      "department": "bedroom",
+      "category": "upholstered-beds",
+      "images": [
+        "clips/tufted-leather-bed"
+      ],
+      "imageSource": "client",
+      "summary": "A button-tufted leather bed from the workshop, shown in the client's own video.",
+      "has3d": false
+    },
+    {
+      "slug": "panelled-wooden-bed",
+      "name": "Panelled Wooden Bed",
+      "department": "bedroom",
+      "category": "wooden-beds",
+      "images": [
+        "products/bed-wooden"
+      ],
+      "imageSource": "illustration",
+      "summary": "A solid wood bed with a panelled headboard and footboard.",
+      "has3d": false
+    },
+    {
+      "slug": "tufted-velvet-headboard",
+      "name": "Tufted Velvet Headboard",
+      "department": "bedroom",
+      "category": "headboards",
+      "images": [
+        "products/headboard-tufted"
+      ],
+      "imageSource": "illustration",
+      "summary": "A tall button-tufted headboard to refresh an existing bed.",
+      "has3d": false
+    },
+    {
+      "slug": "walnut-bedside-table",
+      "name": "Walnut Bedside Table",
+      "department": "bedroom",
+      "category": "bedside-tables",
+      "images": [
+        "products/bedside-table"
+      ],
+      "imageSource": "illustration",
+      "summary": "A two-drawer bedside table in a walnut finish.",
+      "has3d": false
+    },
+    {
+      "slug": "mahogany-3-door-wardrobe",
+      "name": "Mahogany 3-Door Wardrobe",
+      "department": "bedroom",
+      "category": "wardrobes",
+      "images": [
+        "products/wardrobe-3-door-mahogany"
+      ],
+      "imageSource": "illustration",
+      "summary": "A three-door wardrobe in a mahogany finish with brass handles.",
+      "has3d": false
+    },
+    {
+      "slug": "six-drawer-dresser",
+      "name": "Six-Drawer Dresser",
+      "department": "bedroom",
+      "category": "dressers",
+      "images": [
+        "products/dresser"
+      ],
+      "imageSource": "illustration",
+      "summary": "A wide chest of six drawers in a mahogany finish.",
+      "has3d": false
+    },
+    {
+      "slug": "walnut-dressing-table",
+      "name": "Walnut Dressing Table",
+      "department": "bedroom",
+      "category": "dressing-tables",
+      "images": [
+        "products/dressing-table"
+      ],
+      "imageSource": "illustration",
+      "summary": "A dressing table with an oval mirror, drawers and a cushioned stool.",
+      "has3d": false
+    },
+    {
+      "slug": "walnut-executive-desk",
+      "name": "Walnut Executive Desk",
+      "department": "office",
+      "category": "executive-desks",
+      "images": [
+        "products/desk-executive-walnut"
+      ],
+      "imageSource": "illustration",
+      "summary": "An executive desk with a drawer pedestal, in a walnut finish.",
+      "has3d": false
+    },
+    {
+      "slug": "mesh-office-chair",
+      "name": "Mesh Office Chair",
+      "department": "office",
+      "category": "office-chairs",
+      "images": [
+        "products/office-chair-mesh"
+      ],
+      "imageSource": "illustration",
+      "summary": "A high-back office chair with a mesh back and headrest.",
+      "has3d": false
+    },
+    {
+      "slug": "leather-visitor-chair",
+      "name": "Leather Visitor Chair",
+      "department": "office",
+      "category": "visitor-chairs",
+      "images": [
+        "products/visitor-chair"
+      ],
+      "imageSource": "illustration",
+      "summary": "A visitor chair with a padded seat on a chrome frame.",
+      "has3d": false
+    },
+    {
+      "slug": "walnut-conference-table",
+      "name": "Walnut Conference Table",
+      "department": "office",
+      "category": "conference-tables",
+      "images": [
+        "products/conference-table"
+      ],
+      "imageSource": "illustration",
+      "summary": "A boardroom table, made to the length of your meeting room.",
+      "has3d": false
+    },
+    {
+      "slug": "curved-reception-desk",
+      "name": "Curved Reception Desk",
+      "department": "office",
+      "category": "reception-desks",
+      "images": [
+        "products/reception-desk"
+      ],
+      "imageSource": "illustration",
+      "summary": "A curved reception counter with a wooden front panel.",
+      "has3d": false
+    },
+    {
+      "slug": "office-storage-cabinet",
+      "name": "Office Storage Cabinet",
+      "department": "office",
+      "category": "office-storage",
+      "images": [
+        "products/office-cabinet"
+      ],
+      "imageSource": "illustration",
+      "summary": "A tall cabinet with doors and open shelves for files.",
+      "has3d": false
+    },
+    {
+      "slug": "oak-bookshelf",
+      "name": "Oak Bookshelf",
+      "department": "storage",
+      "category": "bookshelves",
+      "images": [
+        "products/bookshelf"
+      ],
+      "imageSource": "illustration",
+      "summary": "A tall open bookshelf with five shelves.",
+      "has3d": false
+    },
+    {
+      "slug": "glass-display-cabinet",
+      "name": "Glass Display Cabinet",
+      "department": "storage",
+      "category": "display-units",
+      "images": [
+        "products/display-cabinet"
+      ],
+      "imageSource": "illustration",
+      "summary": "A display cabinet with glass doors and shelves.",
+      "has3d": false
+    },
+    {
+      "slug": "walnut-shoe-cabinet",
+      "name": "Walnut Shoe Cabinet",
+      "department": "storage",
+      "category": "shoe-racks",
+      "images": [
+        "products/shoe-rack"
+      ],
+      "imageSource": "illustration",
+      "summary": "A slim shoe cabinet with tilt-out doors for the entrance.",
+      "has3d": false
+    },
+    {
+      "slug": "oak-chest-of-drawers",
+      "name": "Oak Chest of Drawers",
+      "department": "storage",
+      "category": "chests-of-drawers",
+      "images": [
+        "products/chest-of-drawers"
+      ],
+      "imageSource": "illustration",
+      "summary": "A tall five-drawer chest with black metal handles.",
+      "has3d": false
+    },
+    {
+      "slug": "teak-patio-set",
+      "name": "Teak Patio Set",
+      "department": "outdoor",
+      "category": "patio-sets",
+      "images": [
+        "products/outdoor-teak-set"
+      ],
+      "imageSource": "illustration",
+      "summary": "An outdoor sofa with cushions and a matching low table.",
+      "has3d": false
+    },
+    {
+      "slug": "teak-garden-armchairs",
+      "name": "Teak Garden Armchairs",
+      "department": "outdoor",
+      "category": "garden-chairs",
+      "images": [
+        "products/garden-chairs"
+      ],
+      "imageSource": "illustration",
+      "summary": "A pair of wooden garden armchairs with seat cushions.",
+      "has3d": false
+    },
+    {
+      "slug": "teak-garden-bench",
+      "name": "Teak Garden Bench",
+      "department": "outdoor",
+      "category": "benches",
+      "images": [
+        "products/outdoor-bench"
+      ],
+      "imageSource": "illustration",
+      "summary": "A slatted wooden bench with armrests for the garden.",
+      "has3d": false
+    },
+    {
+      "slug": "crimson-curtains-with-sheers",
+      "name": "Crimson Curtains with Sheers",
+      "department": "soft-furnishings",
+      "category": "curtains",
+      "images": [
+        "products/curtains-crimson-sheer"
+      ],
+      "imageSource": "illustration",
+      "summary": "Floor-length curtains layered with ivory sheers, measured and fitted.",
+      "has3d": false
+    },
+    {
+      "slug": "navy-roman-blind",
+      "name": "Navy Roman Blind",
+      "department": "soft-furnishings",
+      "category": "blinds",
+      "images": [
+        "products/roman-blind"
+      ],
+      "imageSource": "illustration",
+      "summary": "A fabric Roman blind that folds up neatly.",
+      "has3d": false
+    },
+    {
+      "slug": "scatter-cushions",
+      "name": "Scatter Cushions",
+      "department": "soft-furnishings",
+      "category": "cushions",
+      "images": [
+        "products/cushions"
+      ],
+      "imageSource": "illustration",
+      "summary": "Scatter cushions in fabrics and colours to match your sofa.",
+      "has3d": false
+    },
+    {
+      "slug": "upholstery-fabrics",
+      "name": "Upholstery Fabrics",
+      "department": "soft-furnishings",
+      "category": "upholstery-fabrics",
+      "images": [
+        "products/upholstery-fabrics"
+      ],
+      "imageSource": "illustration",
+      "summary": "Velvet, linen, suede and leather options for new pieces and reupholstery.",
+      "has3d": false
+    },
+    {
+      "slug": "design-your-own-sofa",
+      "name": "Design Your Own Sofa",
+      "department": "custom-furniture",
+      "category": "custom-sofas",
+      "images": [
+        "renders/sofa-3d-studio"
+      ],
+      "imageSource": "render",
+      "summary": "Choose the shape, fabric, colour and legs in 3D, then send the design to us on WhatsApp.",
+      "has3d": true
+    },
+    {
+      "slug": "custom-furniture-commission",
+      "name": "Custom Furniture Commission",
+      "department": "custom-furniture",
+      "category": "custom-pieces",
+      "images": [
+        "clips/workshop-team-repair"
+      ],
+      "imageSource": "client",
+      "summary": "Beds, tables, cabinets and other pieces made to your drawings, photos or measurements.",
+      "has3d": false
+    },
+    {
+      "slug": "black-panelled-wooden-bed",
+      "name": "Black Panelled Wooden Bed",
+      "department": "bedroom",
+      "category": "wooden-beds",
+      "images": [
+        "catalogue/bed-1"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A solid wooden bed with deep raised panels on the headboard and footboard, finished in black.",
+      "has3d": false
+    },
+    {
+      "slug": "maroon-panel-bed-with-lit-bedsides",
+      "name": "Maroon Panel Bed with Lit Bedsides",
+      "department": "bedroom",
+      "category": "wooden-beds",
+      "images": [
+        "catalogue/bed-10"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A maroon panelled bed with built-in bedside cabinets and warm wall lights.",
+      "has3d": false
+    },
+    {
+      "slug": "black-panelled-bed-with-bedsides",
+      "name": "Black Panelled Bed with Bedsides",
+      "department": "bedroom",
+      "category": "wooden-beds",
+      "images": [
+        "catalogue/bed-3"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A tall black panelled bed shown with a pair of matching bedside tables.",
+      "has3d": false
+    },
+    {
+      "slug": "orange-and-beige-panel-bed",
+      "name": "Orange and Beige Panel Bed",
+      "department": "bedroom",
+      "category": "upholstered-beds",
+      "images": [
+        "catalogue/bed-2"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A wooden frame in a bright orange finish with padded beige panels on the headboard and footboard.",
+      "has3d": false
+    },
+    {
+      "slug": "black-channel-tufted-bed-with-bench",
+      "name": "Black Channel-Tufted Bed with Bench",
+      "department": "bedroom",
+      "category": "upholstered-beds",
+      "images": [
+        "catalogue/bed-4"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A black velvet bed with a channel-tufted headboard and a matching storage bench.",
+      "has3d": false
+    },
+    {
+      "slug": "black-velvet-bed-with-crystal-panels",
+      "name": "Black Velvet Bed with Crystal Panels",
+      "department": "bedroom",
+      "category": "upholstered-beds",
+      "images": [
+        "catalogue/bed-5"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A black velvet bed with crystal-detail side panels and an upholstered bench.",
+      "has3d": false
+    },
+    {
+      "slug": "grey-panel-headboard-bed-with-bench",
+      "name": "Grey Panel Headboard Bed with Bench",
+      "department": "bedroom",
+      "category": "upholstered-beds",
+      "images": [
+        "catalogue/bed-6"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A grey upholstered bed with a tall geometric headboard and matching bench.",
+      "has3d": false
+    },
+    {
+      "slug": "grey-sunburst-headboard-bed",
+      "name": "Grey Sunburst Headboard Bed",
+      "department": "bedroom",
+      "category": "upholstered-beds",
+      "images": [
+        "catalogue/bed-7"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A grey velvet bed with a gold-lined sunburst headboard and matching bedside.",
+      "has3d": false
+    },
+    {
+      "slug": "navy-and-gold-velvet-bed",
+      "name": "Navy and Gold Velvet Bed",
+      "department": "bedroom",
+      "category": "upholstered-beds",
+      "images": [
+        "catalogue/bed-8"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A navy velvet bed with gold trim on the headboard and a gold-framed footboard.",
+      "has3d": false
+    },
+    {
+      "slug": "grey-panel-bed-with-lit-headboard",
+      "name": "Grey Panel Bed with Lit Headboard",
+      "department": "bedroom",
+      "category": "upholstered-beds",
+      "images": [
+        "catalogue/bed-9"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A grey panel bed with a padded headboard, wall lights and built-in bedsides.",
+      "has3d": false
+    },
+    {
+      "slug": "honey-wood-dining-set",
+      "name": "Honey Wood Dining Set",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "catalogue/din-1"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A solid wood table and tall slatted chairs in a warm honey finish.",
+      "has3d": false
+    },
+    {
+      "slug": "oak-table-with-studded-chairs",
+      "name": "Oak Table with Studded Chairs",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "catalogue/din-10"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A rustic oak table with linen chairs finished in brass studs.",
+      "has3d": false
+    },
+    {
+      "slug": "glass-top-wooden-dining-set",
+      "name": "Glass-Top Wooden Dining Set",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "catalogue/din-2"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A wooden dining table with a black glass top and padded wooden chairs.",
+      "has3d": false
+    },
+    {
+      "slug": "wheel-base-wooden-dining-set",
+      "name": "Wheel-Base Wooden Dining Set",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "catalogue/din-3"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A wooden table on a carved wheel base with matching high-back chairs.",
+      "has3d": false
+    },
+    {
+      "slug": "round-carved-dining-set",
+      "name": "Round Carved Dining Set",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "catalogue/din-5-a",
+        "catalogue/din-5-b"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A round dining table with a turning centre and cream leather carved chairs, shown from two sides.",
+      "has3d": false
+    },
+    {
+      "slug": "marble-top-dining-set",
+      "name": "Marble-Top Dining Set",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "catalogue/din-7"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A marble-look table on black and gold legs with cream and grey chairs.",
+      "has3d": false
+    },
+    {
+      "slug": "black-table-with-tufted-velvet-chairs",
+      "name": "Black Table with Tufted Velvet Chairs",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "catalogue/din-8"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A black table with blush velvet chairs, button-tufted on the back.",
+      "has3d": false
+    },
+    {
+      "slug": "oval-table-with-boucle-chairs",
+      "name": "Oval Table with Boucl\u00e9 Chairs",
+      "department": "dining-room",
+      "category": "dining-sets",
+      "images": [
+        "catalogue/din-9"
+      ],
+      "imageSource": "catalogue",
+      "summary": "An oval black pedestal table with rounded ivory boucl\u00e9 chairs.",
+      "has3d": false
+    },
+    {
+      "slug": "mustard-and-floral-eyelet-curtains",
+      "name": "Mustard and Floral Eyelet Curtains",
+      "department": "soft-furnishings",
+      "category": "curtains",
+      "images": [
+        "catalogue/cur-1"
+      ],
+      "imageSource": "catalogue",
+      "summary": "Mustard eyelet curtains paired with a floral print, ready to mix and match.",
+      "has3d": false
+    },
+    {
+      "slug": "blue-curtains-with-embroidered-sheer",
+      "name": "Blue Curtains with Embroidered Sheer",
+      "department": "soft-furnishings",
+      "category": "curtains",
+      "images": [
+        "catalogue/cur-2"
+      ],
+      "imageSource": "catalogue",
+      "summary": "Royal blue curtains layered with a sheer embroidered with leaf motifs.",
+      "has3d": false
+    },
+    {
+      "slug": "teal-and-print-curtain-fabrics",
+      "name": "Teal and Print Curtain Fabrics",
+      "department": "soft-furnishings",
+      "category": "curtains",
+      "images": [
+        "catalogue/cur-3"
+      ],
+      "imageSource": "catalogue",
+      "summary": "A range of teal, brown and printed curtain fabrics with decorative borders.",
+      "has3d": false
+    },
+    {
+      "slug": "brown-blackout-curtains-with-sheers",
+      "name": "Brown Blackout Curtains with Sheers",
+      "department": "soft-furnishings",
+      "category": "curtains",
+      "images": [
+        "catalogue/cur-4"
+      ],
+      "imageSource": "catalogue",
+      "summary": "Rich brown curtains with white sheers, tied back to frame the window.",
+      "has3d": false
+    },
+    {
+      "slug": "champagne-curtains-with-lace-sheer",
+      "name": "Champagne Curtains with Lace Sheer",
+      "department": "soft-furnishings",
+      "category": "curtains",
+      "images": [
+        "catalogue/cur-5"
+      ],
+      "imageSource": "catalogue",
+      "summary": "Champagne curtains with tassel tie-backs over a lace-trimmed sheer.",
+      "has3d": false
+    },
+    {
+      "slug": "brown-and-ivory-curtains",
+      "name": "Brown and Ivory Curtains",
+      "department": "soft-furnishings",
+      "category": "curtains",
+      "images": [
+        "catalogue/cur-6"
+      ],
+      "imageSource": "catalogue",
+      "summary": "Two-tone brown and ivory curtains with a full-height white sheer.",
+      "has3d": false
+    },
+    {
+      "slug": "damask-swag-curtains",
+      "name": "Damask Swag Curtains",
+      "department": "soft-furnishings",
+      "category": "curtains",
+      "images": [
+        "catalogue/cur-7"
+      ],
+      "imageSource": "catalogue",
+      "summary": "Formal curtains with a damask swag valance, tassels and a lace sheer.",
+      "has3d": false
+    }
+  ]
+}

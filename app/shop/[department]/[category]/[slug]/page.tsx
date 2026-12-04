@@ -1,0 +1,164 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ArrowRight, Box, Wrench } from "lucide-react";
+import { Breadcrumbs } from "@/components/PageHeader";
+import { Gallery } from "@/components/Gallery";
+import { ProductCard } from "@/components/ProductCard";
+import { ShareButton } from "@/components/ShareButton";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import { business, getProduct, products } from "@/lib/content";
+import { productMessage, SITE_URL, waLink } from "@/lib/whatsapp";
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return products.map((p) => ({ department: p.department, category: p.category, slug: p.slug }));
+}
+
+export async function generateMetadata({ params }: PageProps<"/shop/[department]/[category]/[slug]">): Promise<Metadata> {
+  const { slug } = await params;
+  const p = getProduct(slug);
+  if (!p) return {};
+  const img = p.resolvedImages[0];
+  return {
+    title: p.name,
+    description: `${p.summary} Made to order. Ask for a price on WhatsApp.`,
+    alternates: { canonical: p.href },
+    openGraph: { title: p.name, description: p.summary, images: img ? [{ url: img.src }] : undefined },
+  };
+}
+
+export default async function ProductPage({ params }: PageProps<"/shop/[department]/[category]/[slug]">) {
+  const { department, category, slug } = await params;
+  const p = getProduct(slug);
+  if (!p || p.department !== department || p.category !== category) notFound();
+
+  const url = `${SITE_URL}${p.href}`;
+  const order = waLink(productMessage(p.name, url));
+  const related = products.filter((x) => x.department === p.department && x.slug !== p.slug).slice(0, 4);
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Shop", item: `${SITE_URL}/shop` },
+      { "@type": "ListItem", position: 2, name: p.departmentName, item: `${SITE_URL}/shop/${p.department}` },
+      { "@type": "ListItem", position: 3, name: p.categoryName, item: `${SITE_URL}/shop/${p.department}/${p.category}` },
+      { "@type": "ListItem", position: 4, name: p.name, item: url },
+    ],
+  };
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <section className="container-x pb-16 pt-[104px]">
+        <Breadcrumbs
+          items={[
+            { href: "/shop", label: "Shop" },
+            { href: `/shop/${p.department}`, label: p.departmentName },
+            { href: `/shop/${p.department}/${p.category}`, label: p.categoryName },
+            { label: p.name },
+          ]}
+        />
+        <div className="mt-6 grid gap-10 lg:grid-cols-[1.5fr_1fr]">
+          <Gallery product={p} />
+          <div>
+            <p className="eyebrow">{p.categoryName}</p>
+            <h1 className="mt-2 text-4xl font-semibold leading-tight">{p.name}</h1>
+            <p className="mt-4 text-lg leading-relaxed text-stone">{p.summary}</p>
+            <p className="mt-6 text-xl font-bold text-crimson">Price on request</p>
+
+            <div className="mt-6 grid gap-3">
+              <a href={order} target="_blank" rel="noopener" className="btn btn-primary">
+                <WhatsAppIcon /> Ask for price on WhatsApp
+              </a>
+              {p.has3d && (
+                <Link href="/studio" className="btn btn-navy">
+                  <Box className="h-4 w-4" aria-hidden /> Design it in 3D
+                </Link>
+              )}
+              <div className="grid grid-cols-2 gap-3">
+                <ShareButton title={p.name} url={p.href} />
+                {business.phone ? (
+                  <a href={`tel:+${business.phoneIntl}`} className="btn btn-outline">
+                    Call us
+                  </a>
+                ) : (
+                  <Link href="/contact" className="btn btn-outline">
+                    Contact
+                  </Link>
+                )}
+              </div>
+            </div>
+
+            <dl className="mt-8 divide-y divide-line border-y border-line text-sm">
+              <div className="flex justify-between gap-4 py-3">
+                <dt className="text-stone">Size</dt>
+                <dd className="text-right font-semibold">Made to your measurements</dd>
+              </div>
+              <div className="flex justify-between gap-4 py-3">
+                <dt className="text-stone">Fabric, colour and finish</dt>
+                <dd className="text-right font-semibold">Your choice, agreed with us</dd>
+              </div>
+              <div className="flex justify-between gap-4 py-3">
+                <dt className="text-stone">Price and availability</dt>
+                <dd className="text-right font-semibold">Confirmed on WhatsApp</dd>
+              </div>
+              {business.deliveryAreas && (
+                <div className="flex justify-between gap-4 py-3">
+                  <dt className="text-stone">Delivery</dt>
+                  <dd className="text-right font-semibold">{business.deliveryAreas.join(", ")}</dd>
+                </div>
+              )}
+              {business.warranty && (
+                <div className="flex justify-between gap-4 py-3">
+                  <dt className="text-stone">Warranty</dt>
+                  <dd className="text-right font-semibold">{business.warranty}</dd>
+                </div>
+              )}
+            </dl>
+
+            <p className="mt-4 text-xs leading-relaxed text-stone">
+              {p.imageSource === "client"
+                ? "Photo from the workshop's own work."
+                : p.imageSource === "render"
+                  ? "3D render from our studio. Your piece is made by hand to the size, fabric and colour you choose."
+                  : p.imageSource === "stock"
+                    ? "Style example photo (Unsplash). We make pieces in this style by hand, to the size, fabric and colour you choose."
+                    : "This picture shows the design. Your piece is made by hand to the size, fabric and colour you choose."}
+            </p>
+
+            <Link href="/quote" className="mt-8 flex items-center gap-4 rounded-[6px] bg-ivory-2 p-5 hover:bg-[#e2d9cb]">
+              <Wrench className="h-6 w-6 shrink-0 text-crimson" aria-hidden />
+              <span>
+                <span className="block font-bold">Need yours restored instead?</span>
+                <span className="text-sm text-stone">Send photos and get a repair quote.</span>
+              </span>
+              <ArrowRight className="ml-auto h-4 w-4" aria-hidden />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {related.length > 0 && (
+        <section className="border-t border-line bg-white py-16">
+          <div className="container-x">
+            <h2 className="text-3xl font-semibold">More from {p.departmentName.toLowerCase()}</h2>
+            <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4 md:gap-x-6">
+              {related.map((r) => (
+                <ProductCard key={r.slug} product={r} />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <div className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-ivory/95 p-3 pr-20 backdrop-blur lg:hidden">
+        <a href={order} target="_blank" rel="noopener" className="btn btn-primary w-full">
+          <WhatsAppIcon /> Ask for price
+        </a>
+      </div>
+    </>
+  );
+}

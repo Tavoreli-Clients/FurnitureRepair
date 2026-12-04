@@ -1,0 +1,9 @@
+{
+  "_readme": "Client reviews shown on the homepage (after Our Work) and on the Our Work page. Paste each client's own words into quote, then set sample to false. Entries with sample: true only show on your computer (npm run dev), never on the live site.",
+  "testimonials": [
+    { "name": "Dennis Pius", "service": "Sofa repair", "quote": "Paste Dennis Pius's own words about the sofa repair here.", "sample": true },
+    { "name": "James Moriga", "service": "Recliner repair", "quote": "Paste James Moriga's own words about the recliner work here.", "sample": true },
+    { "name": "Caleb Muli", "service": "New furniture", "quote": "Paste Caleb Muli's own words about the furniture we made here.", "sample": true },
+    { "name": "Joseph Matata", "service": "Curtains", "quote": "Paste Joseph Matata's own words about the curtains here.", "sample": true }
+  ]
+}

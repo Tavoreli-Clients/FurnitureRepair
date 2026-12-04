@@ -1,0 +1,17 @@
+{
+  "_readme": "Add only real pairs: a photo of the SAME piece before and after the workshop's work. Put the photos in public/media/before-after/ and list them here. The sliders on the homepage and Services page appear automatically. service must match a service id (sofa-repair, recliner-repair, wood-restoration, deep-cleaning, custom-furniture, curtains).",
+  "pairs": [
+    {
+      "title": "Tan leather 3-seater recliner, peeling leather restored",
+      "service": "sofa-repair",
+      "before": "/media/client/before-tan-leather-3-seater.webp",
+      "after": "/media/before-after/tan-leather-3-seater-after.webp"
+    },
+    {
+      "title": "2-seater recliner with console, reupholstered in grey suede",
+      "service": "recliner-repair",
+      "before": "/media/client/before-tan-leather-2-seater.webp",
+      "after": "/media/before-after/grey-recliner-2-seater-after.webp"
+    }
+  ]
+}

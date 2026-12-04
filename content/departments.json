@@ -1,0 +1,236 @@
+{
+  "departments": [
+    {
+      "slug": "living-room",
+      "name": "Living room",
+      "intro": "Sofas, recliners, chairs and tables for the room you live in.",
+      "cover": "products/u-shaped-sectional",
+      "categories": [
+        {
+          "slug": "standard-sofas",
+          "name": "Standard sofas"
+        },
+        {
+          "slug": "l-shaped-sofas",
+          "name": "L-shaped sofas"
+        },
+        {
+          "slug": "u-shaped-sectionals",
+          "name": "U-shaped sectionals"
+        },
+        {
+          "slug": "modular-sofas",
+          "name": "Modular sofas"
+        },
+        {
+          "slug": "sofa-beds",
+          "name": "Sofa beds"
+        },
+        {
+          "slug": "recliner-sofas",
+          "name": "Recliners"
+        },
+        {
+          "slug": "armchairs",
+          "name": "Armchairs"
+        },
+        {
+          "slug": "accent-chairs",
+          "name": "Accent chairs"
+        },
+        {
+          "slug": "ottomans",
+          "name": "Ottomans"
+        },
+        {
+          "slug": "coffee-tables",
+          "name": "Coffee tables"
+        },
+        {
+          "slug": "tv-stands",
+          "name": "TV stands"
+        }
+      ]
+    },
+    {
+      "slug": "dining-room",
+      "name": "Dining room",
+      "intro": "Dining sets, chairs and sideboards for every size of table.",
+      "cover": "catalogue/din-5-a",
+      "categories": [
+        {
+          "slug": "dining-sets",
+          "name": "Dining sets"
+        },
+        {
+          "slug": "dining-chairs",
+          "name": "Dining chairs"
+        },
+        {
+          "slug": "bar-stools",
+          "name": "Bar stools"
+        },
+        {
+          "slug": "sideboards",
+          "name": "Sideboards"
+        }
+      ]
+    },
+    {
+      "slug": "bedroom",
+      "name": "Bedroom",
+      "intro": "Beds, headboards and storage, made to fit your room.",
+      "cover": "catalogue/bed-7",
+      "categories": [
+        {
+          "slug": "upholstered-beds",
+          "name": "Upholstered beds"
+        },
+        {
+          "slug": "wooden-beds",
+          "name": "Wooden beds"
+        },
+        {
+          "slug": "headboards",
+          "name": "Headboards"
+        },
+        {
+          "slug": "bedside-tables",
+          "name": "Bedside tables"
+        },
+        {
+          "slug": "wardrobes",
+          "name": "Wardrobes"
+        },
+        {
+          "slug": "dressers",
+          "name": "Dressers"
+        },
+        {
+          "slug": "dressing-tables",
+          "name": "Dressing tables"
+        }
+      ]
+    },
+    {
+      "slug": "office",
+      "name": "Office",
+      "intro": "Desks, chairs and storage for offices and home studies.",
+      "cover": "products/office-chair-mesh",
+      "categories": [
+        {
+          "slug": "executive-desks",
+          "name": "Executive desks"
+        },
+        {
+          "slug": "office-chairs",
+          "name": "Office chairs"
+        },
+        {
+          "slug": "visitor-chairs",
+          "name": "Visitor chairs"
+        },
+        {
+          "slug": "conference-tables",
+          "name": "Conference tables"
+        },
+        {
+          "slug": "reception-desks",
+          "name": "Reception desks"
+        },
+        {
+          "slug": "office-storage",
+          "name": "Office storage"
+        }
+      ]
+    },
+    {
+      "slug": "storage",
+      "name": "Storage",
+      "intro": "Cabinets, shelves and drawers that keep a home in order.",
+      "cover": "products/display-cabinet",
+      "categories": [
+        {
+          "slug": "bookshelves",
+          "name": "Bookshelves"
+        },
+        {
+          "slug": "display-units",
+          "name": "Display units"
+        },
+        {
+          "slug": "shoe-racks",
+          "name": "Shoe racks"
+        },
+        {
+          "slug": "chests-of-drawers",
+          "name": "Chests of drawers"
+        },
+        {
+          "slug": "wall-units",
+          "name": "Wall units"
+        }
+      ]
+    },
+    {
+      "slug": "outdoor",
+      "name": "Outdoor",
+      "intro": "Garden and patio furniture for verandas and lawns.",
+      "cover": "products/outdoor-teak-set",
+      "categories": [
+        {
+          "slug": "patio-sets",
+          "name": "Patio sets"
+        },
+        {
+          "slug": "garden-chairs",
+          "name": "Garden chairs"
+        },
+        {
+          "slug": "benches",
+          "name": "Benches"
+        }
+      ]
+    },
+    {
+      "slug": "soft-furnishings",
+      "name": "Soft furnishings",
+      "intro": "Curtains, blinds, cushions and upholstery fabrics.",
+      "cover": "catalogue/cur-6",
+      "categories": [
+        {
+          "slug": "curtains",
+          "name": "Curtains"
+        },
+        {
+          "slug": "blinds",
+          "name": "Blinds"
+        },
+        {
+          "slug": "cushions",
+          "name": "Cushions"
+        },
+        {
+          "slug": "upholstery-fabrics",
+          "name": "Upholstery fabrics"
+        }
+      ]
+    },
+    {
+      "slug": "custom-furniture",
+      "name": "Custom furniture",
+      "intro": "Tell us what you need and we will make it to your size, fabric and colour.",
+      "cover": "renders/sofa-3d-studio",
+      "categories": [
+        {
+          "slug": "custom-sofas",
+          "name": "Custom sofas"
+        },
+        {
+          "slug": "custom-pieces",
+          "name": "Other custom pieces"
+        }
+      ]
+    }
+  ]
+}
