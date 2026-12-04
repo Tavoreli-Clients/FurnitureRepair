@@ -8,7 +8,8 @@ import { Testimonials } from "@/components/Testimonials";
 
 export const metadata: Metadata = pageMeta({
   title: "Our work",
-  description: "Photos and videos of furniture made, repaired and delivered by our workshop.",
+  description:
+    "Photos and videos of furniture made, repaired and delivered by our workshop.",
   path: "/our-work",
 });
 
@@ -42,8 +43,10 @@ const CLIPS = [
 
 const MIXED: { type: "clip" | "photo"; name: string; label: string }[] = [];
 for (let i = 0; i < Math.max(PHOTOS.length, CLIPS.length); i++) {
-  if (CLIPS[i]) MIXED.push({ type: "clip", name: CLIPS[i][0], label: CLIPS[i][1] });
-  if (PHOTOS[i]) MIXED.push({ type: "photo", name: PHOTOS[i][0], label: PHOTOS[i][1] });
+  if (CLIPS[i])
+    MIXED.push({ type: "clip", name: CLIPS[i][0], label: CLIPS[i][1] });
+  if (PHOTOS[i])
+    MIXED.push({ type: "photo", name: PHOTOS[i][0], label: PHOTOS[i][1] });
 }
 
 export default function OurWorkPage() {
@@ -63,14 +66,24 @@ export default function OurWorkPage() {
                 <div className="aspect-[9/16] overflow-hidden rounded-[6px] bg-charcoal">
                   <LoopClip name={m.name} label={m.label} />
                 </div>
-                <figcaption className="mt-2 text-sm text-stone">{m.label}</figcaption>
+                <figcaption className="mt-2 text-sm text-stone">
+                  {m.label}
+                </figcaption>
               </figure>
             ) : (
               <figure key={m.name} className="break-inside-avoid">
                 <div className="relative aspect-[4/3] overflow-hidden rounded-[6px]">
-                  <Image src={`/media/client/${m.name}.webp`} alt={m.label} fill sizes="(min-width:1024px) 25vw, 50vw" className="object-cover" />
+                  <Image
+                    src={`/media/client/${m.name}.webp`}
+                    alt={m.label}
+                    fill
+                    sizes="(min-width:1024px) 25vw, 50vw"
+                    className="object-cover"
+                  />
                 </div>
-                <figcaption className="mt-2 text-sm text-stone">{m.label}</figcaption>
+                <figcaption className="mt-2 text-sm text-stone">
+                  {m.label}
+                </figcaption>
               </figure>
             ),
           )}

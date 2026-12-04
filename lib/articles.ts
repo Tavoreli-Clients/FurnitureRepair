@@ -1,6 +1,5 @@
 import "server-only";
-import fs from "node:fs";
-import path from "node:path";
+import articlesJson from "@/content/generated/articles.json";
 
 /**
  * Articles live in content/articles/<slug>.md. Each file starts with a block like:
@@ -14,6 +13,7 @@ import path from "node:path";
  * ---
  * The body uses simple Markdown: ## and ### headings, paragraphs, "- " lists,
  * **bold** and [link text](/path). Set draft: true to hide an article.
+ * The build bundles them into content/generated/articles.json (scripts/build-manifests.mjs).
  */
 export type Article = {
   slug: string;
@@ -27,10 +27,7 @@ export type Article = {
   body: string;
 };
 
-const DIR = path.join(process.cwd(), "content", "articles");
-
-function parse(file: string): Article {
-  const raw = fs.readFileSync(path.join(DIR, file), "utf8");
+function parse({ file, raw }: { file: string; raw: string }): Article {
   const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!m) throw new Error(`Article ${file} is missing its --- header block`);
   const meta: Record<string, string> = {};
@@ -52,14 +49,10 @@ function parse(file: string): Article {
   };
 }
 
-export const articles: Article[] = fs.existsSync(DIR)
-  ? fs
-      .readdirSync(DIR)
-      .filter((f) => f.endsWith(".md"))
-      .map(parse)
-      .filter((a) => !a.draft)
-      .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title))
-  : [];
+export const articles: Article[] = articlesJson.articles
+  .map(parse)
+  .filter((a) => !a.draft)
+  .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 
 export const getArticle = (slug: string) => articles.find((a) => a.slug === slug);
 

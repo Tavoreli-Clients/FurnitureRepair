@@ -1,6 +1,5 @@
 import "server-only";
-import { existsSync } from "node:fs";
-import path from "node:path";
+import mediaJson from "@/content/generated/media.json";
 import { z } from "zod";
 import businessJson from "@/content/business.json";
 import departmentsJson from "@/content/departments.json";
@@ -78,10 +77,13 @@ function unsplash(id: string, view: number) {
   return `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1200&h=900&q=72${UNSPLASH_VIEWS[view]}`;
 }
 
+// Built from public/media by scripts/build-manifests.mjs (no disk reads at request time).
+const MEDIA = new Set<string>(mediaJson.files);
+
 function resolveImage(key: string, alt: string) {
   if (key.startsWith("unsplash:")) return { src: unsplash(key.slice(9), 0), alt };
   const src = `/media/${key}.webp`;
-  return existsSync(path.join(process.cwd(), "public", src)) ? { src, alt } : null;
+  return MEDIA.has(src) ? { src, alt } : null;
 }
 
 export const products: Product[] = z
