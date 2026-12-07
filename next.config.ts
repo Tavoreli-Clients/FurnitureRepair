@@ -9,6 +9,16 @@ const nextConfig: NextConfig = {
   async redirects() {
     return redirectsJson.redirects.map((r) => ({ source: r.from, destination: r.to, statusCode: 301 as const }));
   },
+  // Photos, clips and the hero film keep their file names when replaced, so cache
+  // them for 30 days (not "immutable") and let browsers refresh in the background.
+  async headers() {
+    return [
+      {
+        source: "/media/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" }],
+      },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {

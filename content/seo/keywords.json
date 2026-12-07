@@ -1,5 +1,5 @@
 {
- "_readme": "Keyword map: which page should rank for which search. These are TARGETS chosen from what each page covers. None has been checked for search volume or competition: before building more content around one, check it in Google Search Console (Performance report, once the site has data) or Google Keyword Planner. One main page per keyword, so pages don't compete. Location words (e.g. 'in Nairobi', 'in Kenya') should be added only for areas confirmed in content/seo/locations.json, and then they point to that area's page.",
+ "_readme": "Keyword map: which page should rank for which search. These are TARGETS chosen from what each page covers. None has been checked for search volume or competition: before building more content around one, check it in Google Search Console (Performance report, once the site has data) or Google Keyword Planner. One main page per keyword, so pages don't compete. Market (Denis, 2026-12-07): Kenya first, Nairobi the strongest focus. Kenya wording is live in titles. Nairobi searches point to the same service pages; their titles switch from 'in Kenya' to 'in Nairobi' once primaryArea is set in site.json, and a separate /areas/nairobi page is built only when locations.json has a confirmed, real intro.",
  "verified": false,
  "keywords": [
   {
@@ -25,7 +25,7 @@
   {
    "keyword": "leather sofa repair",
    "intent": "service",
-   "page": "/services/sofa-repair-upholstery"
+   "page": "/services/leather-sofa-restoration"
   },
   {
    "keyword": "recliner repair",
@@ -291,6 +291,126 @@
    "keyword": "design my own sofa",
    "intent": "commercial",
    "page": "/studio"
+  },
+  {
+   "keyword": "furniture repair Kenya",
+   "intent": "service",
+   "page": "/"
+  },
+  {
+   "keyword": "furniture repair Nairobi",
+   "intent": "service",
+   "page": "/"
+  },
+  {
+   "keyword": "upholstery Kenya",
+   "intent": "service",
+   "page": "/services/sofa-repair-upholstery"
+  },
+  {
+   "keyword": "sofa repair Nairobi",
+   "intent": "service",
+   "page": "/services/sofa-repair-upholstery"
+  },
+  {
+   "keyword": "sofa upholstery Kenya",
+   "intent": "service",
+   "page": "/services/sofa-repair-upholstery"
+  },
+  {
+   "keyword": "leather sofa restoration",
+   "intent": "service",
+   "page": "/services/leather-sofa-restoration"
+  },
+  {
+   "keyword": "peeling leather sofa repair",
+   "intent": "service",
+   "page": "/services/leather-sofa-restoration"
+  },
+  {
+   "keyword": "leather recliner repair",
+   "intent": "service",
+   "page": "/services/leather-sofa-restoration"
+  },
+  {
+   "keyword": "recliner repair Kenya",
+   "intent": "service",
+   "page": "/services/recliner-repair"
+  },
+  {
+   "keyword": "recliner repair Nairobi",
+   "intent": "service",
+   "page": "/services/recliner-repair"
+  },
+  {
+   "keyword": "furniture restoration Kenya",
+   "intent": "service",
+   "page": "/services/furniture-restoration"
+  },
+  {
+   "keyword": "dining table restoration",
+   "intent": "service",
+   "page": "/services/wooden-furniture-repair-polishing"
+  },
+  {
+   "keyword": "custom furniture Kenya",
+   "intent": "service",
+   "page": "/services/custom-furniture"
+  },
+  {
+   "keyword": "custom sofas Kenya",
+   "intent": "service",
+   "page": "/services/custom-furniture"
+  },
+  {
+   "keyword": "furniture cleaning Kenya",
+   "intent": "service",
+   "page": "/services/furniture-cleaning"
+  },
+  {
+   "keyword": "curtains Nairobi",
+   "intent": "service",
+   "page": "/services/curtains-blinds"
+  },
+  {
+   "keyword": "foam replacement Nairobi",
+   "intent": "service",
+   "page": "/services/foam-cushion-replacement"
+  },
+  {
+   "keyword": "modern sofas Nairobi",
+   "intent": "product",
+   "page": "/shop/living-room/standard-sofas"
+  },
+  {
+   "keyword": "sofa repair cost Kenya",
+   "intent": "informational",
+   "page": "/resources/what-affects-sofa-repair-cost"
+  },
+  {
+   "keyword": "how to fix peeling leather sofa",
+   "intent": "informational",
+   "page": "/resources/how-to-fix-a-peeling-leather-sofa"
+  },
+  {
+   "keyword": "why is my leather sofa peeling",
+   "intent": "informational",
+   "page": "/resources/how-to-fix-a-peeling-leather-sofa"
+  },
+  {
+   "keyword": "signs sofa needs new foam",
+   "intent": "informational",
+   "page": "/resources/signs-your-sofa-needs-new-foam"
+  },
+  {
+   "keyword": "how to restore old dining chairs",
+   "intent": "informational",
+   "page": "/resources/how-to-restore-old-dining-chairs"
+  },
+  {
+   "keyword": "how to identify quality furniture",
+   "intent": "informational",
+   "page": "/resources/how-to-spot-quality-furniture"
   }
  ]
 }
