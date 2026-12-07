@@ -182,3 +182,108 @@ h3,
     transform: translateX(-50%);
   }
 }
+
+/* Splash loader (components/SplashLoader.tsx): logo reveal on the first page of a visit.
+   CSS only, about 1.6 s, then it slides away and stops catching clicks. */
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background: var(--color-ivory);
+  animation: splash-out 0.45s cubic-bezier(0.7, 0, 0.3, 1) 1.2s forwards;
+}
+.splash-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.splash-mark {
+  overflow: visible;
+}
+.splash-frame {
+  fill: none;
+  stroke: var(--color-navy);
+  stroke-width: 10;
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: splash-draw 0.6s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+.splash-tab {
+  fill: var(--color-crimson);
+  opacity: 0;
+  transform: translateY(-18px);
+  animation: splash-drop 0.35s cubic-bezier(0.3, 1.4, 0.5, 1) 0.45s forwards;
+}
+.splash-fr {
+  fill: var(--color-navy);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 58px;
+  opacity: 0;
+  animation: splash-rise 0.35s ease-out 0.55s forwards;
+}
+.splash-word {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+}
+.splash-furniture,
+.splash-repair {
+  opacity: 0;
+  animation: splash-track 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.7s forwards;
+}
+.splash-furniture {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+  letter-spacing: 0.6em;
+  --ls: 0.18em;
+}
+.splash-repair {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-crimson);
+  letter-spacing: 0.9em;
+  --ls: 0.5em;
+  animation-delay: 0.8s;
+}
+.splash-line {
+  display: block;
+  width: 72px;
+  height: 2px;
+  background: var(--color-crimson);
+  transform: scaleX(0);
+  animation: splash-line 0.4s ease-out 0.85s forwards;
+}
+@keyframes splash-draw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes splash-drop {
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes splash-rise {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes splash-track {
+  to { opacity: 1; letter-spacing: var(--ls); }
+}
+@keyframes splash-line {
+  to { transform: scaleX(1); }
+}
+@keyframes splash-out {
+  to { transform: translateY(-100%); visibility: hidden; }
+}
+.splash-fr { transform-box: fill-box; transform-origin: center; }
+html[data-splash="seen"] .splash {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .splash { display: none; }
+}
