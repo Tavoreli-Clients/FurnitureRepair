@@ -11,7 +11,7 @@ Whether you are ordering a new sofa or reupholstering an old one, the covering y
 
 - **Looks:** smooth and rich, and it suits recliners and classic sofas.
 - **Living with it:** spills wipe off easily, and it doesn't hold dust the way fabric can.
-- **Watch for:** strong direct sun dries leather out over time, and cheaper coverings can peel. Keep leather sofas out of direct afternoon sun where you can.
+- **Watch for:** strong direct sun dries leather out over time, and cheaper coverings can peel (see [what to do about a peeling leather sofa](/resources/how-to-fix-a-peeling-leather-sofa)). Keep leather sofas out of direct afternoon sun where you can.
 
 ## Suede-look and microfibre
 

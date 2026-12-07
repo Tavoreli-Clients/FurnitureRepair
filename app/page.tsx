@@ -12,7 +12,7 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { beforeAfterPairs, business, departmentCover, departments, products, productsIn } from "@/lib/content";
 import { waLink } from "@/lib/whatsapp";
 import { JsonLd } from "@/components/JsonLd";
-import { pageMeta, seo, webPageLd } from "@/lib/seo";
+import { localArea, pageMeta, seo, webPageLd } from "@/lib/seo";
 
 export const metadata = pageMeta({ title: seo.defaultTitle, description: seo.defaultDescription, path: "/", absoluteTitle: true });
 
@@ -60,7 +60,7 @@ export default function Home() {
         />
         <div className="container-x relative flex h-full items-end pb-16 md:items-center md:pb-0">
           <div className="reveal max-w-xl">
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-white/80">Repair · Restore · Reupholster</p>
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-white/80">Furniture repair · Upholstery · Made to order · {localArea}</p>
             <h1 className="mt-4 text-[2.6rem] font-semibold leading-[1.05] sm:text-6xl">
               Crafted for living.
               <br />

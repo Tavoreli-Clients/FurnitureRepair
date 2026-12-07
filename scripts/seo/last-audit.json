@@ -1,34 +1,34 @@
 {
  "summary": {
-  "crawled": 635,
-  "ok200": 635,
+  "crawled": 640,
+  "ok200": 640,
   "redirects": [],
-  "indexable": 155,
+  "indexable": 160,
   "noindex": 480,
   "noindexSample": [
-   "/shop/dining-room/dining-sets/modern-dining-set",
-   "/shop/living-room/l-shaped-sofas/white-l-shaped-sofa"
+   "/shop/dining-room/dining-sets/dining-set-design-2",
+   "/shop/dining-room/dining-sets/green-wooden-dining-set"
   ],
   "sitemaps": {
    "/sitemap.xml": 12,
    "/sitemaps/departments.xml": 8,
    "/sitemaps/categories.xml": 42,
    "/sitemaps/products.xml": 74,
-   "/sitemaps/services.xml": 8,
-   "/sitemaps/articles.xml": 11
+   "/sitemaps/services.xml": 9,
+   "/sitemaps/articles.xml": 15
   },
-  "sitemapUrls": 155,
+  "sitemapUrls": 160,
   "localImagesChecked": 264,
   "jsonLdTypes": {
-   "WebPage": 9,
-   "FurnitureStore": 635,
-   "LocalBusiness": 635,
-   "WebSite": 635,
-   "BreadcrumbList": 634,
-   "Service": 8,
-   "FAQPage": 8,
-   "VideoObject": 8,
-   "BlogPosting": 11
+   "BreadcrumbList": 639,
+   "FurnitureStore": 640,
+   "LocalBusiness": 640,
+   "WebSite": 640,
+   "WebPage": 10,
+   "Service": 9,
+   "FAQPage": 9,
+   "VideoObject": 9,
+   "BlogPosting": 15
   },
   "issues": 0
  },

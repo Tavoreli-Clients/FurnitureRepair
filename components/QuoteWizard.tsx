@@ -5,6 +5,7 @@ import { upload } from "@vercel/blob/client";
 import { Camera, Check, ChevronLeft, ImagePlus, Loader2, X } from "lucide-react";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 import { WHATSAPP_NUMBER } from "@/lib/whatsapp";
+import { track } from "@/lib/track";
 
 type ServiceOpt = { id: string; name: string; benefit: string };
 
@@ -125,6 +126,12 @@ export function QuoteWizard({ services }: { services: ServiceOpt[] }) {
 
   const waHref = (text: string) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 
+  /** Marks the quote as sent (photos uploaded, shared, or handed to WhatsApp) and records the conversion. */
+  const finish = (d: { mode: "uploaded" | "shared" | "manual"; href: string }) => {
+    track("quote_submit", { service, method: d.mode, photos: photos.length });
+    setDone(d);
+  };
+
   const submit = async () => {
     const e = validate();
     if (e) return setError(e);
@@ -142,7 +149,7 @@ export function QuoteWizard({ services }: { services: ServiceOpt[] }) {
           urls.push(res.url);
         }
         const href = waHref(message(urls));
-        setDone({ mode: "uploaded", href });
+        finish({ mode: "uploaded", href });
         window.open(href, "_blank", "noopener");
         setBusy(false);
         setProgress("");
@@ -158,7 +165,7 @@ export function QuoteWizard({ services }: { services: ServiceOpt[] }) {
     if (typeof navigator.canShare === "function" && navigator.canShare(shareData)) {
       try {
         await navigator.share(shareData);
-        setDone({ mode: "shared", href: waHref(text) });
+        finish({ mode: "shared", href: waHref(text) });
         setBusy(false);
         return;
       } catch (err) {
@@ -169,7 +176,7 @@ export function QuoteWizard({ services }: { services: ServiceOpt[] }) {
       }
     }
     const href = waHref(text);
-    setDone({ mode: "manual", href });
+    finish({ mode: "manual", href });
     window.open(href, "_blank", "noopener");
     setBusy(false);
   };
