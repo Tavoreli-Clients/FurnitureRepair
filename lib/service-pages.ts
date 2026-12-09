@@ -68,6 +68,18 @@ const RAW_SERVICE_PAGES: ServicePage[] = [
         q: "Do I have to bring the sofa to you?",
         a: "Tell us where you are when you send photos and we will explain the options for your piece. Some work can be done on site.",
       },
+      {
+        q: "Do you repair and reupholster sofas across {area}?",
+        a: "Send photos and tell us your area on WhatsApp. We will tell you whether we can collect the piece, work on it at your home or office, or deliver it back after the work. We reply with a price before any work starts.",
+      },
+      {
+        q: "Which upholstery fabric is best for a family sofa?",
+        a: "Tightly woven fabrics and suede-look fabrics wear well and are easier to keep clean than loose weaves or light velvets. With children or pets, a darker or patterned colour hides marks better. Our guide to choosing upholstery fabric covers the options.",
+      },
+      {
+        q: "Can you reupholster a sofa set to match my curtains or room?",
+        a: "Yes. Send photos of the room, or of the curtain fabric, with photos of the sofa, and we will suggest fabrics and colours that go together.",
+      },
     ],
     images: [
       { src: "/media/client/before-tan-leather-3-seater.webp", alt: "Tan leather three-seater recliner with peeling leather before repair", tag: "Before" },
@@ -135,6 +147,14 @@ const RAW_SERVICE_PAGES: ServicePage[] = [
         q: "How much does leather sofa restoration cost?",
         a: "It depends on the size of the sofa, whether it has recliners, and the covering you choose. Send photos and we will reply on WhatsApp with what it needs and a price before any work starts.",
       },
+      {
+        q: "How can I tell if my sofa is real leather or PU leather?",
+        a: "Real leather has an uneven grain and small natural marks, and it dries and cracks with age rather than peeling. Bonded and PU leather have a regular printed pattern, and where they tear you can see a fabric backing. If the surface is flaking off in strips, it is almost always PU or bonded leather.",
+      },
+      {
+        q: "Do you restore leather sofas across {area}?",
+        a: "Send photos and tell us your area on WhatsApp. We will tell you whether we can collect the piece, work on it at your home or office, or deliver it back after the work. We reply with a price before any work starts.",
+      },
     ],
     images: [
       { src: "/media/client/before-tan-leather-3-seater.webp", alt: "Tan leather three-seater recliner sofa with peeling leather before restoration", tag: "Before" },
@@ -183,6 +203,18 @@ const RAW_SERVICE_PAGES: ServicePage[] = [
         q: "How much does recliner repair cost?",
         a: "It depends on whether the mechanism, the upholstery or both need work. Send photos or a video and we will reply with a price before we start.",
       },
+      {
+        q: "Can you repair just one seat of a recliner sofa?",
+        a: "Usually, yes. Each reclining seat normally has its own mechanism, so one seat can often be repaired on its own. A short video of that seat opening and closing helps us confirm.",
+      },
+      {
+        q: "Why does my recliner squeak or jerk?",
+        a: "Squeaks usually come from loose bolts or dry pivot points. Jerking, grinding or a footrest that drops points to worn mechanism parts. Have it checked early, before a part breaks and takes others with it.",
+      },
+      {
+        q: "Do you repair recliners across {area}?",
+        a: "Send photos and tell us your area on WhatsApp. We will tell you whether we can collect the piece, work on it at your home or office, or deliver it back after the work. We reply with a price before any work starts.",
+      },
     ],
     images: [
       { src: "/media/client/before-tan-leather-2-seater.webp", alt: "Tan leather two-seater recliner with peeling leather before repair", tag: "Before" },
@@ -222,6 +254,22 @@ const RAW_SERVICE_PAGES: ServicePage[] = [
         q: "How long does furniture restoration take?",
         a: "It depends on the piece and how much work it needs. We will give you a time frame with your quote.",
       },
+      {
+        q: "Is my old furniture worth restoring?",
+        a: "Pieces with a solid wood frame and good joints are usually worth restoring, and so is furniture with sentimental value. If a frame is badly broken chipboard, a new piece may make more sense, and we will tell you honestly.",
+      },
+      {
+        q: "Can you restore only some pieces of a set?",
+        a: "Yes. We can restore the pieces that need it and match the finish or fabric to the rest of the set as closely as we can.",
+      },
+      {
+        q: "How do I get a quote for furniture restoration?",
+        a: "Send photos of the whole piece and close-ups of the damage on WhatsApp or through the quote form. We reply with what it needs and a price before any work starts.",
+      },
+      {
+        q: "Do you restore furniture across {area}?",
+        a: "Send photos and tell us your area on WhatsApp. We will tell you whether we can collect the piece, work on it at your home or office, or deliver it back after the work. We reply with a price before any work starts.",
+      },
     ],
     images: [
       { src: "/media/client/before-tan-leather-3-seater.webp", alt: "Leather sofa with peeling surface before restoration", tag: "Before" },
@@ -258,6 +306,22 @@ const RAW_SERVICE_PAGES: ServicePage[] = [
       {
         q: "Can you match the colour of my other furniture?",
         a: "Send photos of the piece and of the furniture you want it to match, and we will tell you how close we can get.",
+      },
+      {
+        q: "Can scratches and water rings be removed from a wooden table?",
+        a: "Light marks and dull patches can often be polished out. Deeper scratches, burns and water damage usually need the surface sanded and refinished.",
+      },
+      {
+        q: "Do you fix wobbly dining chairs?",
+        a: "Yes. Loose joints, legs and rails are taken apart where needed, re-glued and strengthened, and we can reupholster the seats at the same time.",
+      },
+      {
+        q: "Do you polish mahogany furniture?",
+        a: "Yes. We repair and polish mahogany, teak and other solid wood furniture, including carved pieces.",
+      },
+      {
+        q: "Do you repair and polish wooden furniture across {area}?",
+        a: "Send photos and tell us your area on WhatsApp. We will tell you whether we can collect the piece, work on it at your home or office, or deliver it back after the work. We reply with a price before any work starts.",
       },
     ],
     images: [
@@ -303,6 +367,18 @@ const RAW_SERVICE_PAGES: ServicePage[] = [
         q: "How long does a custom piece take?",
         a: "It depends on the piece and the materials. We will give you a time frame when we confirm your order.",
       },
+      {
+        q: "Can you make a sofa to fit my room exactly?",
+        a: "Yes. Custom pieces are made to your size, so send the length of the wall or the space it needs to fit, and we will suggest a shape that works.",
+      },
+      {
+        q: "Which fabrics and colours can I choose?",
+        a: "You can see the fabrics, leathers and colours we work with on the Materials page, or send a photo of what you have in mind.",
+      },
+      {
+        q: "Do you deliver custom furniture across {area}?",
+        a: "Tell us your area when you order and we will confirm delivery with you before work starts.",
+      },
     ],
     images: [
       { src: "/media/catalogue/bed-8.webp", alt: "Navy and gold velvet bed" },
@@ -340,6 +416,18 @@ const RAW_SERVICE_PAGES: ServicePage[] = [
       {
         q: "Do you clean mattresses?",
         a: "Yes, mattress cleaning is part of our deep cleaning service.",
+      },
+      {
+        q: "How often should a sofa be deep cleaned?",
+        a: "Most homes do well with a deep clean once or twice a year, and more often with children or pets. Vacuuming the seats every week keeps dust out of the fabric in between.",
+      },
+      {
+        q: "Should I clean or reupholster a stained sofa?",
+        a: "If the fabric is sound and only dirty or stained, cleaning is the place to start. If it is torn, faded or worn thin, new fabric is the better option.",
+      },
+      {
+        q: "How do I get a quote for sofa or mattress cleaning?",
+        a: "Send photos of the pieces, close-ups of any stains and your area on WhatsApp, and tell us how many seats or mattresses need cleaning. We reply with a price before any work starts.",
       },
     ],
     images: [
@@ -380,6 +468,22 @@ const RAW_SERVICE_PAGES: ServicePage[] = [
         q: "Do you install curtains?",
         a: "Tell us what you need when you ask for a quote, and we will confirm what is included.",
       },
+      {
+        q: "Do I need blackout curtains or sheers?",
+        a: "Blackout or lined curtains keep out light and heat and suit bedrooms and rooms with strong sun. Sheers let daylight in while giving privacy. Many rooms use both together on a double rail.",
+      },
+      {
+        q: "How do I measure my windows for curtains?",
+        a: "Measure the width of the rail or window, plus a little extra on each side, and the height from the rail to where you want the curtain to end, the floor or the sill. A photo with a tape measure in view helps us check.",
+      },
+      {
+        q: "Can you make cushions to match my curtains?",
+        a: "Yes. We make scatter cushions, and can make them in fabrics that go with your curtains and sofa.",
+      },
+      {
+        q: "Do you make curtains for offices?",
+        a: "Yes. We make curtains and blinds for offices as well as living rooms and bedrooms. Send the window sizes and photos for a quote.",
+      },
     ],
     images: [
       { src: "/media/catalogue/cur-5.webp", alt: "Champagne curtains with lace sheer" },
@@ -419,6 +523,22 @@ const RAW_SERVICE_PAGES: ServicePage[] = [
         q: "How do I know if my sofa needs new foam?",
         a: "If the seats sink, feel flat, or the cushions no longer spring back, the foam has usually worn out.",
       },
+      {
+        q: "Which foam is best for sofa seats?",
+        a: "Higher density foam holds its shape for longer, and firmness is a matter of what you find comfortable. Tell us how you like a seat to feel and we will suggest a foam for your sofa.",
+      },
+      {
+        q: "My sofa sags but the foam looks fine. What is wrong?",
+        a: "Sagging can also come from worn webbing or springs under the foam. We check what is underneath when we look at the sofa, so the repair fixes the real cause.",
+      },
+      {
+        q: "Can you put new foam in dining chair seats?",
+        a: "Yes. Dining chair seats can have new foam, and new fabric at the same time if you want it.",
+      },
+      {
+        q: "How do I get a quote for new sofa foam?",
+        a: "Send photos of the seats and cushions on WhatsApp, tell us how many need new foam and your area, and we reply with a price before any work starts.",
+      },
     ],
     images: [
       { src: "/media/client/sofa-grey-suede-2-seater.webp", alt: "Sofa with worn seats", tag: "Before" },
@@ -433,7 +553,12 @@ const RAW_SERVICE_PAGES: ServicePage[] = [
   },
 ];
 
-/** Titles and descriptions use {area}: "Kenya", or the confirmed city in content/seo/site.json. */
-export const SERVICE_PAGES: ServicePage[] = RAW_SERVICE_PAGES.map((p) => ({ ...p, seoTitle: localise(p.seoTitle), seoDescription: localise(p.seoDescription) }));
+/** Titles, descriptions and FAQs use {area}: "Kenya", or the confirmed city in content/seo/site.json. */
+export const SERVICE_PAGES: ServicePage[] = RAW_SERVICE_PAGES.map((p) => ({
+  ...p,
+  seoTitle: localise(p.seoTitle),
+  seoDescription: localise(p.seoDescription),
+  faqs: p.faqs.map((f) => ({ q: localise(f.q), a: localise(f.a) })),
+}));
 
 export const getServicePage = (slug: string) => SERVICE_PAGES.find((s) => s.slug === slug);
