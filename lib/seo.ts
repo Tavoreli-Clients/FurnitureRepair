@@ -99,6 +99,7 @@ export function breadcrumbLd(items: Crumb[]) {
 
 export const ORG_ID = `${SITE_URL}/#business`;
 
+// Only real links go to Google; "coming soon" pages are left out.
 const sameAs = Object.values(business.social).filter((x): x is string => !!x);
 
 /** LocalBusiness / FurnitureStore built only from confirmed facts in business.json. */
@@ -110,7 +111,7 @@ export function businessLd() {
     name: business.name,
     url: SITE_URL,
     logo: abs("/media/brand/furniture-repair-logo-transparent.png"),
-    image: [abs("/media/hero/hero-poster.webp"), abs("/media/client/sofa-set-tufted-brown.webp")],
+    image: [abs("/media/hero/restore-film-logo.webp"), abs("/media/client/sofa-set-tufted-brown.webp")],
     description: seo.defaultDescription,
   };
   if (business.phoneIntl) data.telephone = `+${business.phoneIntl}`;

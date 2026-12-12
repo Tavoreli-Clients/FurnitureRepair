@@ -8,7 +8,10 @@
     "start": "next start",
     "lint": "eslint",
     "prebuild": "node scripts/build-manifests.mjs",
-    "predev": "node scripts/build-manifests.mjs"
+    "predev": "node scripts/build-manifests.mjs",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "cf-build": "opennextjs-cloudflare build"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
@@ -24,6 +27,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@opennextjs/cloudflare": "^1.21.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
@@ -33,6 +37,7 @@
     "eslint-config-next": "16.5.0",
     "sharp": "^0.35.6",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.173.1"
   }
 }

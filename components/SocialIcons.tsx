@@ -1,4 +1,10 @@
-import { business } from "@/lib/content";
+// Social page icons. Pure markup with no server-only imports, so both server
+// components (Footer, pages) and the client Header can use it. Links come from
+// content/business.json via `socialLinks` in lib/content.ts.
+
+export type SocialLink = { network: "tiktok" | "instagram" | "facebook"; href: string | null };
+
+const NAMES = { tiktok: "TikTok", instagram: "Instagram", facebook: "Facebook" } as const;
 
 const ICONS = {
   facebook: "M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4a21 21 0 0 0-2.3-.1c-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z",
@@ -8,26 +14,60 @@ const ICONS = {
     "M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 0 1-2.6 2.5 2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 3.4-2.5V9.6a5.7 5.7 0 0 0-6.5 5.7 5.7 5.7 0 0 0 5.7 5.7 5.7 5.7 0 0 0 5.7-5.7V9a7.4 7.4 0 0 0 4.3 1.4V7.3s-1.9.1-3.2-1.5",
 } as const;
 
-export function SocialIcons() {
-  const links = (Object.keys(ICONS) as (keyof typeof ICONS)[]).filter((k) => business.social[k]);
+const TONES = {
+  // On navy or dark photos (footer, hero, transparent header)
+  light: "bg-white/10 text-white hover:bg-crimson",
+  // On ivory/white (solid header, mobile menu, contact page)
+  dark: "bg-navy/8 text-navy hover:bg-crimson hover:text-white",
+} as const;
+
+export function SocialIcons({
+  links,
+  tone = "light",
+  size = "md",
+  className = "",
+}: {
+  links: SocialLink[];
+  tone?: keyof typeof TONES;
+  size?: "sm" | "md";
+  className?: string;
+}) {
   if (links.length === 0) return null;
+  const box = size === "sm" ? "h-9 w-9" : "h-10 w-10";
+  const icon = size === "sm" ? "h-[18px] w-[18px]" : "h-5 w-5";
   return (
-    <ul className="mt-6 flex gap-3">
-      {links.map((k) => (
-        <li key={k}>
-          <a
-            href={business.social[k]!}
-            target="_blank"
-            rel="noopener"
-            aria-label={`Furniture Repair on ${k[0].toUpperCase() + k.slice(1)}`}
-            className="grid h-10 w-10 place-items-center rounded-full bg-white/10 hover:bg-white/20"
-          >
-            <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor" aria-hidden>
-              <path d={ICONS[k]} />
-            </svg>
-          </a>
-        </li>
-      ))}
+    <ul className={`flex gap-2.5 ${className}`}>
+      {links.map(({ network, href }) => {
+        const svg = (
+          <svg viewBox="0 0 24 24" className={icon} fill="currentColor" aria-hidden>
+            <path d={ICONS[network]} />
+          </svg>
+        );
+        return (
+          <li key={network}>
+            {href ? (
+              <a
+                href={href}
+                target="_blank"
+                rel="noopener"
+                aria-label={`Furniture Repair on ${NAMES[network]}`}
+                className={`grid ${box} place-items-center rounded-full transition-colors ${TONES[tone]}`}
+              >
+                {svg}
+              </a>
+            ) : (
+              <span
+                title={`${NAMES[network]} page coming soon`}
+                aria-label={`${NAMES[network]} page coming soon`}
+                role="img"
+                className={`grid ${box} cursor-default place-items-center rounded-full opacity-60 ${TONES[tone].split(" hover:")[0]}`}
+              >
+                {svg}
+              </span>
+            )}
+          </li>
+        );
+      })}
     </ul>
   );
 }
