@@ -34,8 +34,9 @@ Edit `social` in `content/business.json`. Paste the full page link; `""` shows t
 
 ## Deploying on Cloudflare Workers
 
-`wrangler.jsonc` and `open-next.config.ts` hold the Cloudflare setup. `npx wrangler deploy` first runs the OpenNext build and copies the pre-built pages into the Worker's static assets, so pages are served ready-made instead of being re-rendered on every visit (re-rendering went past the free plan's CPU limit and caused error 1102 / "Internal Server Error"). The Worker name in `wrangler.jsonc` must match the one in Cloudflare (`furniturerepair`).
+`wrangler.jsonc` and `open-next.config.ts` hold the Cloudflare setup. Cloudflare build settings: build command `npm run build` (runs the OpenNext build, which runs `next build` itself), deploy command `npx wrangler deploy` (hands over to `opennextjs-cloudflare deploy`, which copies the pre-built pages into the Worker's static assets). Pages are served ready-made instead of being re-rendered on every visit (re-rendering went past the free plan's CPU limit and caused error 1102 / "Internal Server Error"). The Worker name in `wrangler.jsonc` must match the one in Cloudflare (`furniturerepair`).
 
+- `npm run build:next`: plain Next.js build only (quick check).
 - `npm run preview`: build and run the Worker locally.
 - `npm run deploy`: build and deploy from your own computer (needs `npx wrangler login`).
 
