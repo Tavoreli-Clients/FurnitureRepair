@@ -1,6 +1,7 @@
 import "server-only";
 import mediaJson from "@/content/generated/media.json";
 import { z } from "zod";
+import type { SocialLink } from "@/components/SocialIcons";
 import businessJson from "@/content/business.json";
 import departmentsJson from "@/content/departments.json";
 import productsJson from "@/content/products.json";
@@ -21,10 +22,11 @@ const Business = z.object({
   deliveryAreas: z.array(z.string()).nullable(),
   warranty: z.string().nullable(),
   siteUrl: z.string().url(),
+  // A full https link, "" for "coming soon" (icon shown, not clickable), or null to hide it.
   social: z.object({
-    facebook: z.string().url().nullable(),
-    instagram: z.string().url().nullable(),
-    tiktok: z.string().url().nullable(),
+    tiktok: z.union([z.string().url(), z.literal("")]).nullable(),
+    instagram: z.union([z.string().url(), z.literal("")]).nullable(),
+    facebook: z.union([z.string().url(), z.literal("")]).nullable(),
   }),
 });
 
@@ -68,6 +70,11 @@ export type Product = ProductData & {
 };
 
 export const business = Business.parse(businessJson);
+
+/** Social pages in display order. href is null for a page that is "coming soon". */
+export const socialLinks: SocialLink[] = (["tiktok", "instagram", "facebook"] as const)
+  .filter((k) => business.social[k] !== null)
+  .map((k) => ({ network: k, href: business.social[k] || null }));
 export const departments = z.array(Department).parse(departmentsJson.departments);
 
 // Unsplash photos are served from Unsplash's own image CDN (imgix), so each

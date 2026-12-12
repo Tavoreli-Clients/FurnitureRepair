@@ -43,3 +43,8 @@ next-env.d.ts
 # client originals (never deploy)
 /media-originals
 .env*.local
+
+# Cloudflare / OpenNext build output
+/.open-next
+/.wrangler
+.dev.vars*

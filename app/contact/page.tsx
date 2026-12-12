@@ -4,7 +4,8 @@ import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { business } from "@/lib/content";
+import { business, socialLinks } from "@/lib/content";
+import { SocialIcons } from "@/components/SocialIcons";
 import { waLink } from "@/lib/whatsapp";
 
 export const metadata: Metadata = pageMeta({
@@ -65,6 +66,13 @@ export default function ContactPage() {
                   </li>
                 ))}
               </ul>
+            </div>
+          )}
+          {socialLinks.length > 0 && (
+            <div className="rounded-[6px] bg-white p-6">
+              <p className="text-lg font-bold">See our latest work</p>
+              <p className="text-stone">Repairs, restorations and new pieces from the workshop.</p>
+              <SocialIcons links={socialLinks} tone="dark" className="mt-4" />
             </div>
           )}
           <Link href="/quote" className="btn btn-primary w-full">

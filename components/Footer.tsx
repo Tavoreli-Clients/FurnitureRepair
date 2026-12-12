@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { business, departments } from "@/lib/content";
+import { business, departments, socialLinks } from "@/lib/content";
 import { waLink } from "@/lib/whatsapp";
 import { SERVICE_PAGES } from "@/lib/service-pages";
 import { Logo } from "./Logo";
@@ -17,7 +17,12 @@ export function Footer() {
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/75">
             New furniture made to order, and the pieces you already love repaired, restored and reupholstered.
           </p>
-          <SocialIcons />
+          {socialLinks.length > 0 && (
+            <div className="mt-6">
+              <p className="eyebrow !text-white/75">Follow our work</p>
+              <SocialIcons links={socialLinks} className="mt-3" />
+            </div>
+          )}
         </div>
         <div>
           <h2 className="eyebrow !text-white/75">Shop</h2>

@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Must match the Worker name in Cloudflare.
+  "name": "furniturerepair",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  // `wrangler deploy` runs this first, so the OpenNext build happens whatever
+  // build command is set in the Cloudflare dashboard.
+  "build": {
+    "command": "npx opennextjs-cloudflare build && npx opennextjs-cloudflare populateCache local"
+  },
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "furniturerepair"
+    }
+  ],
+  "images": {
+    "binding": "IMAGES"
+  },
+  // Keep any variables set in the Cloudflare dashboard on each deploy.
+  "keep_vars": true,
+  "observability": {
+    "enabled": true
+  }
+}
