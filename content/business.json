@@ -15,9 +15,10 @@
   "deliveryAreas": null,
   "warranty": null,
   "siteUrl": "https://furniturerepair.co.ke",
+  "_socialNote": "Social pages, shown as icons in the header, footer, hero and contact page, and sent to Google (sameAs). Paste the full page link. An empty \"\" shows the icon as 'coming soon' (not clickable); null hides it.",
   "social": {
-    "facebook": null,
-    "instagram": null,
-    "tiktok": null
+    "tiktok": "https://www.tiktok.com/@furtunire.repair",
+    "instagram": "https://www.instagram.com/furni_turerepair",
+    "facebook": ""
   }
 }

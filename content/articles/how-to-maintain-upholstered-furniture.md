@@ -27,5 +27,5 @@ Direct sun fades fabric and dries leather. Curtains, sheers or blinds make a big
 ## When to get help
 
 - Stains that don't come out with blotting need a [deep clean](/services/furniture-cleaning).
-- Seats that sink or feel flat need [new foam](/services/foam-cushion-replacement).
-- Worn, torn or peeling coverings need [reupholstery](/services/sofa-repair-upholstery).
+- Worn, torn or peeling coverings need [reupholstery](/services/sofa-repair-upholstery), or [leather sofa restoration](/services/leather-sofa-restoration) if the leather is flaking.
+- Seats that sink or cushions that stay flat need [new foam](/services/foam-cushion-replacement): see [signs your sofa needs new foam](/resources/signs-your-sofa-needs-new-foam).

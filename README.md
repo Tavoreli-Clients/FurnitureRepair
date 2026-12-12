@@ -28,7 +28,18 @@ All content lives in `content/`. The build stops with a clear message if a file 
 2. Run `node scripts/import-canva.mjs "C:\Users\piusd\Downloads\Furtunire Client\canva-products"`.
 3. Commit and push. The images appear on the next deploy.
 
-## Deploying on Vercel
+## Social links
+
+Edit `social` in `content/business.json`. Paste the full page link; `""` shows the icon as "coming soon" (not clickable), `null` hides it. The icons appear in the header, mobile menu, hero, footer and contact page, and real links are sent to Google as `sameAs`.
+
+## Deploying on Cloudflare Workers
+
+`wrangler.jsonc` and `open-next.config.ts` hold the Cloudflare setup. `npx wrangler deploy` first runs the OpenNext build and copies the pre-built pages into the Worker's static assets, so pages are served ready-made instead of being re-rendered on every visit (re-rendering went past the free plan's CPU limit and caused error 1102 / "Internal Server Error"). The Worker name in `wrangler.jsonc` must match the one in Cloudflare (`furniturerepair`).
+
+- `npm run preview`: build and run the Worker locally.
+- `npm run deploy`: build and deploy from your own computer (needs `npx wrangler login`).
+
+## Deploying on Vercel (old setup)
 
 1. Import this GitHub repository at vercel.com/new (framework: Next.js, no settings to change).
 2. **Photo uploads:** in the Vercel project open Storage, create a Blob store and connect it to the project. That adds `BLOB_READ_WRITE_TOKEN` automatically. Redeploy.
@@ -38,7 +49,7 @@ All content lives in `content/`. The build stops with a clear message if a file 
 ## Media rules
 
 - `public/media/client` and `public/media/clips` are the client's own photos and videos.
-- `public/media/hero` is the approved hero film, unchanged (720p and a 480p copy for phones).
+- `public/media/hero` is the hero film (2026-12: leather sofa restoration + finished rooms, ending on the logo). Muted 480p (phones), 720p and 1080p copies plus a poster. To replace it, keep the file names or update `components/HeroFilm.tsx`.
 - `media-originals/` (not committed) holds read-only copies of the client's original files.
 
 ## SEO and search

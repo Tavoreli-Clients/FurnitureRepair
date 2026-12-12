@@ -7,12 +7,33 @@ import { Gallery } from "@/components/Gallery";
 import { ProductCard } from "@/components/ProductCard";
 import { ShareButton } from "@/components/ShareButton";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { business, getProduct, products } from "@/lib/content";
+import { business, getDepartment, getProduct, products } from "@/lib/content";
+import { getArticle } from "@/lib/articles";
 import { productMessage, SITE_URL, waLink } from "@/lib/whatsapp";
 import { JsonLd } from "@/components/JsonLd";
 import { abs, isNoindexProduct, ORG_ID, pageMeta } from "@/lib/seo";
 
 export const dynamicParams = false;
+
+// A buying guide that fits each department (or category), linked from every product page.
+const GUIDE_BY_CATEGORY: Record<string, string> = {
+  "recliner-sofas": "leather-vs-fabric-upholstery",
+  curtains: "how-to-choose-curtains",
+  blinds: "how-to-choose-curtains",
+  "upholstery-fabrics": "how-to-choose-upholstery-fabric",
+  "upholstered-beds": "how-to-choose-upholstery-fabric",
+  headboards: "how-to-choose-upholstery-fabric",
+};
+const GUIDE_BY_DEPARTMENT: Record<string, string> = {
+  "living-room": "buying-a-custom-sofa",
+  "dining-room": "how-to-choose-a-dining-table",
+  bedroom: "how-to-care-for-wooden-furniture",
+  office: "how-to-care-for-wooden-furniture",
+  storage: "how-to-care-for-wooden-furniture",
+  outdoor: "how-to-care-for-wooden-furniture",
+  "soft-furnishings": "how-to-choose-upholstery-fabric",
+  "custom-furniture": "buying-a-custom-sofa",
+};
 
 export function generateStaticParams() {
   return products.map((p) => ({ department: p.department, category: p.category, slug: p.slug }));
@@ -39,6 +60,8 @@ export default async function ProductPage({ params }: PageProps<"/shop/[departme
   if (!p || p.department !== department || p.category !== category) notFound();
 
   const url = `${SITE_URL}${p.href}`;
+  const categoryIntro = getDepartment(p.department)?.categories.find((c) => c.slug === p.category)?.intro;
+  const guide = getArticle(GUIDE_BY_CATEGORY[p.category] ?? GUIDE_BY_DEPARTMENT[p.department] ?? "");
   const order = waLink(productMessage(p.name, url));
   const sameCat = products.filter((x) => x.category === p.category && x.slug !== p.slug);
   const sameDep = products.filter((x) => x.department === p.department && x.category !== p.category);
@@ -165,6 +188,36 @@ export default async function ProductPage({ params }: PageProps<"/shop/[departme
               </span>
               <ArrowRight className="ml-auto h-4 w-4" aria-hidden />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-line py-14">
+        <div className="container-x grid gap-10 lg:grid-cols-2">
+          <div>
+            <h2 className="text-2xl font-semibold">About {p.categoryName.toLowerCase()}</h2>
+            {categoryIntro && <p className="mt-3 leading-relaxed text-stone">{categoryIntro}</p>}
+            <p className="mt-3 leading-relaxed text-stone">
+              The {p.name.toLowerCase()} is a starting point. We can change the size, fabric or leather, colour and finish, and
+              build it by hand in our workshop.
+            </p>
+            {guide && (
+              <p className="mt-4">
+                Buying guide:{" "}
+                <Link href={`/resources/${guide.slug}`} className="font-semibold text-crimson underline-offset-4 hover:underline">
+                  {guide.title}
+                </Link>
+              </p>
+            )}
+          </div>
+          <div>
+            <h2 className="text-2xl font-semibold">How ordering works</h2>
+            <ol className="mt-3 list-decimal space-y-2 pl-5 leading-relaxed text-stone">
+              <li>Send us this design on WhatsApp, with your room size or a photo of the space.</li>
+              <li>We agree the size, fabric, colour and price with you before any work starts.</li>
+              <li>Your piece is made by hand in our workshop.</li>
+              <li>We deliver it and set it up in your home.</li>
+            </ol>
           </div>
         </div>
       </section>

@@ -8,6 +8,14 @@ export const seo = siteJson;
 export const SITE_URL = business.siteUrl.replace(/\/$/, "");
 export const abs = (path: string) => (path.startsWith("http") ? path : `${SITE_URL}${path === "/" ? "" : path}`);
 
+/**
+ * The place name used in service titles and copy: the confirmed primary city
+ * (site.json primaryArea, e.g. "Nairobi") or else the country.
+ */
+export const localArea: string = (siteJson as { primaryArea?: string | null }).primaryArea || siteJson.country;
+/** Replaces {area} in titles and descriptions with localArea. */
+export const localise = (text: string) => text.replaceAll("{area}", localArea);
+
 /** Only locations Denis has confirmed, with real content, become pages and areaServed. */
 export type Location = { slug: string; name: string; confirmed: boolean; intro: string | null; neighbourhoods: string[]; notes?: string };
 export const confirmedLocations = (locationsJson.locations as Location[]).filter(
@@ -91,6 +99,7 @@ export function breadcrumbLd(items: Crumb[]) {
 
 export const ORG_ID = `${SITE_URL}/#business`;
 
+// Only real links go to Google; "coming soon" pages are left out.
 const sameAs = Object.values(business.social).filter((x): x is string => !!x);
 
 /** LocalBusiness / FurnitureStore built only from confirmed facts in business.json. */
@@ -102,18 +111,22 @@ export function businessLd() {
     name: business.name,
     url: SITE_URL,
     logo: abs("/media/brand/furniture-repair-logo-transparent.png"),
-    image: [abs("/media/hero/hero-poster.webp"), abs("/media/client/sofa-set-tufted-brown.webp")],
+    image: [abs("/media/hero/restore-film-logo.webp"), abs("/media/client/sofa-set-tufted-brown.webp")],
     description: seo.defaultDescription,
   };
   if (business.phoneIntl) data.telephone = `+${business.phoneIntl}`;
   if (business.email) data.email = business.email;
   if (business.addressLine) {
     data.address = { "@type": "PostalAddress", streetAddress: business.addressLine, addressLocality: business.location ?? undefined, addressCountry: "KE" };
+  } else {
+    data.address = { "@type": "PostalAddress", addressCountry: "KE", ...(business.location ? { addressLocality: business.location } : {}) };
   }
   if (business.mapLink) data.hasMap = business.mapLink;
   if (business.hours?.length) data.openingHours = business.hours.map((h) => `${h.days} ${h.time}`);
-  const areas = [...(business.deliveryAreas ?? []), ...confirmedLocations.map((l) => l.name)];
-  if (areas.length) data.areaServed = [...new Set(areas)].map((name) => ({ "@type": "Place", name }));
+  // Kenya is the market Denis chose (2026-12-07). Cities are added only once confirmed.
+  const primary = (siteJson as { primaryArea?: string | null }).primaryArea;
+  const areas = [...new Set([...(primary ? [primary] : []), ...(business.deliveryAreas ?? []), ...confirmedLocations.map((l) => l.name)])];
+  data.areaServed = [{ "@type": "Country", name: siteJson.country }, ...areas.map((name) => ({ "@type": "City", name }))];
   if (sameAs.length) data.sameAs = sameAs;
   return data;
 }

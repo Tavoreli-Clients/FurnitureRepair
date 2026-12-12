@@ -1,14 +1,17 @@
 {
-  "_readme": "Search settings Denis can edit. Leave a value null until it is confirmed. Verification codes come from Google Search Console and Bing Webmaster Tools (see docs/SEO-SETUP.md). ga4MeasurementId looks like G-XXXXXXXXXX.",
+  "_readme": "Search settings Denis can edit. Leave a value null until it is confirmed. Verification codes come from Google Search Console and Bing Webmaster Tools (see docs/SEO-SETUP.md). ga4MeasurementId looks like G-XXXXXXXXXX. primaryArea: set to a city (e.g. \"Nairobi\") only once the client confirms they work there; service page titles then say \"in Nairobi\" instead of \"in Kenya\". gtmContainerId (GTM-XXXXXXX) is optional; conversion events go to GA4 and to the dataLayer either way (see docs/ANALYTICS-EVENTS.md).",
   "siteName": "Furniture Repair",
-  "defaultTitle": "Furniture Repair | New furniture, repair, restoration and reupholstery",
-  "defaultDescription": "Shop sofas, recliners, dining sets, beds and more made to order, or get your furniture repaired, restored and reupholstered. Ask for a price on WhatsApp.",
-  "defaultImage": "/media/hero/hero-poster.webp",
+  "defaultTitle": "Furniture Repair, Upholstery & Custom Furniture in Kenya",
+  "defaultDescription": "Furniture repair, sofa reupholstery, recliner repair and restoration in Kenya, plus sofas, beds and dining sets made to order. Get a quote on WhatsApp.",
+  "defaultImage": "/media/hero/restore-film-logo.webp",
   "locale": "en_KE",
+  "country": "Kenya",
+  "primaryArea": null,
   "twitterHandle": null,
   "googleSiteVerification": null,
   "bingSiteVerification": null,
   "ga4MeasurementId": null,
+  "gtmContainerId": null,
   "publishedVideosDate": "2026-12-04",
   "noindexStockProducts": true
 }

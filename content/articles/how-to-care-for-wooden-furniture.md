@@ -24,7 +24,7 @@ Wobbly chairs get worse with use. If a chair or table leg starts to move, stop u
 - White rings, cloudy patches or a dull finish that cleaning doesn't fix.
 - Scratches through the finish to the bare wood.
 - Loose chair backs, legs or table rails.
-- Worn or stained seat upholstery on dining chairs.
+- Worn or stained seat upholstery on dining chairs (see [how to restore old dining chairs](/resources/how-to-restore-old-dining-chairs)).
 
 These are all things that [wooden furniture repair and polishing](/services/wooden-furniture-repair-polishing) can fix. Polishing brings back colour and shine, and refinishing deals with deeper damage.
 

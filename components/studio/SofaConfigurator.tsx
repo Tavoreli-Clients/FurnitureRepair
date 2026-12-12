@@ -164,7 +164,7 @@ export function SofaConfigurator() {
           <p className="mt-1 font-semibold">{summary}</p>
         </div>
         <div className="mt-4 grid gap-2">
-          <a href="#" onClick={(e) => (e.currentTarget.href = orderHref())} target="_blank" rel="noopener" className="btn btn-primary">
+          <a href="#" data-track="studio_design_send" onClick={(e) => (e.currentTarget.href = orderHref())} target="_blank" rel="noopener" className="btn btn-primary">
             <WhatsAppIcon /> Send this design on WhatsApp
           </a>
           <div className="grid grid-cols-2 gap-2">

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Box, Camera, Hammer, MessageCircle, Sofa, Truck, Wrench } from "lucide-react";
+import { ArrowRight, Box, Check, Camera, Hammer, MessageCircle, Sofa, Truck, Wrench } from "lucide-react";
 import { HeroFilm } from "@/components/HeroFilm";
 import { BeforeAfter } from "@/components/BeforeAfter";
 import { Testimonials } from "@/components/Testimonials";
@@ -9,12 +9,19 @@ import { LoopClip } from "@/components/LoopClip";
 import { CollectionTabs } from "@/components/CollectionTabs";
 import { MATERIALS } from "@/components/Swatches";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import { beforeAfterPairs, business, departmentCover, departments, products, productsIn } from "@/lib/content";
+import { beforeAfterPairs, business, departmentCover, departments, products, productsIn, socialLinks } from "@/lib/content";
+import { SocialIcons } from "@/components/SocialIcons";
 import { waLink } from "@/lib/whatsapp";
 import { JsonLd } from "@/components/JsonLd";
-import { pageMeta, seo, webPageLd } from "@/lib/seo";
+import { localArea, pageMeta, seo, webPageLd } from "@/lib/seo";
 
 export const metadata = pageMeta({ title: seo.defaultTitle, description: seo.defaultDescription, path: "/", absoluteTitle: true });
+
+const HERO_POINTS = [
+  "Send photos on WhatsApp and get a quote",
+  "Fabric, colour and price agreed before work starts",
+  "Delivered and set up at your home",
+];
 
 const STEPS = [
   { icon: Camera, title: "Choose or send photos", text: "Pick a piece from the catalogue, design one in 3D, or send photos of the furniture you want repaired." },
@@ -51,33 +58,62 @@ export default function Home() {
   return (
     <>
       <JsonLd data={webPageLd({ path: "/", name: seo.defaultTitle, description: seo.defaultDescription })} />
-      {/* Hero: approved film, unchanged, with the headline overlaid on the left */}
-      <section className="relative h-[92svh] min-h-[560px] overflow-hidden bg-charcoal text-white">
-        <HeroFilm />
-        <div
-          className="absolute inset-0 bg-[linear-gradient(90deg,rgba(20,18,16,0.78)_0%,rgba(20,18,16,0.5)_34%,rgba(20,18,16,0)_62%)] max-md:bg-[linear-gradient(0deg,rgba(20,18,16,0.85)_0%,rgba(20,18,16,0.45)_45%,rgba(20,18,16,0)_70%)]"
-          aria-hidden
-        />
-        <div className="container-x relative flex h-full items-end pb-16 md:items-center md:pb-0">
+      {/* Hero: headline on the left, the restoration film framed on the right (ends on the logo) */}
+      <section className="hero-surface relative overflow-hidden text-white">
+        <div className="container-x relative grid items-center gap-9 pb-14 pt-[96px] lg:min-h-[92svh] lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:gap-14 lg:pb-20 lg:pt-[104px]">
           <div className="reveal max-w-xl">
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-white/80">Repair · Restore · Reupholster</p>
-            <h1 className="mt-4 text-[2.6rem] font-semibold leading-[1.05] sm:text-6xl">
+            <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-white/80">
+              <span className="h-[3px] w-8 rounded-full bg-crimson" aria-hidden />
+              Repair · Restore · Reupholster · {localArea}
+            </p>
+            <h1 className="mt-5 text-[2.6rem] font-semibold leading-[1.04] sm:text-6xl lg:text-[3.5rem] xl:text-[3.9rem]">
               Crafted for living.
-              <br />
-              Restored to last.
+              <span className="mt-1 block italic text-[#e9d6bd]">Restored to last.</span>
             </h1>
-            <p className="mt-5 max-w-md text-lg leading-relaxed text-white/85">
-              New sofas, recliners, dining sets and beds made to order, and the furniture you already own brought back to life.
+            <p className="mt-6 max-w-md text-lg leading-relaxed text-white/85">
+              Worn, torn or tired furniture brought back to life by hand in our workshop, and new sofas, recliners, dining sets and beds made to order.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/shop" className="btn btn-primary">
-                Shop furniture
-              </Link>
-              <Link href="/quote" className="btn btn-light">
+              <Link href="/quote" className="btn btn-primary">
                 Get a repair quote
               </Link>
+              <Link href="/shop" className="btn btn-light">
+                Shop furniture
+              </Link>
             </div>
+            <ul className="mt-9 hidden gap-2.5 text-[0.95rem] text-white/85 sm:grid">
+              {HERO_POINTS.map((t) => (
+                <li key={t} className="flex items-start gap-3">
+                  <Check className="mt-0.5 h-5 w-5 shrink-0 rounded-full bg-crimson p-[3px] text-white" aria-hidden />
+                  {t}
+                </li>
+              ))}
+            </ul>
+            {socialLinks.length > 0 && (
+              <div className="mt-9 flex items-center gap-4">
+                <span className="text-xs font-bold uppercase tracking-[0.18em] text-white/70">Follow our work</span>
+                <SocialIcons links={socialLinks} size="sm" />
+              </div>
+            )}
           </div>
+
+          {/* Film first on phones so it is seen without scrolling; on the right on desktop */}
+          <figure className="reveal relative mx-auto w-full max-w-[720px] max-lg:order-first lg:max-w-none">
+            <div className="relative">
+              {/* Offset mahogany frame and crimson keystone, taken from the FR logo */}
+              <div className="absolute -bottom-2.5 -right-2.5 left-2.5 top-2.5 rounded-[14px] border-2 border-mahogany/70 sm:-bottom-4 sm:-right-4 sm:left-4 sm:top-4" aria-hidden />
+              <div className="relative aspect-video overflow-hidden rounded-[12px] bg-charcoal shadow-[0_30px_80px_-20px_rgba(0,0,0,0.65)] ring-1 ring-white/15">
+                <HeroFilm />
+              </div>
+              <span className="hero-keystone absolute left-1/2 top-0 h-4 w-12 -translate-x-1/2 -translate-y-[2px] bg-crimson sm:h-5 sm:w-14" aria-hidden />
+            </div>
+            <figcaption className="relative mt-6 max-sm:hidden flex flex-wrap items-center justify-between gap-3 text-sm text-white/75">
+              <span>From worn to restored, finished by hand in our workshop.</span>
+              <Link href="/our-work" className="inline-flex items-center gap-1 font-bold text-white hover:text-[#e9d6bd]">
+                See our work <ArrowRight className="h-4 w-4" aria-hidden />
+              </Link>
+            </figcaption>
+          </figure>
         </div>
       </section>
 

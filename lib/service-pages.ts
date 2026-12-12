@@ -3,6 +3,8 @@
  * Keep to facts the business has confirmed: no prices, turnaround times or
  * warranties unless they are real. quoteId must match an id in lib/services.ts.
  */
+import { localise } from "@/lib/seo";
+
 export type ServicePage = {
   slug: string;
   quoteId: string;
@@ -29,14 +31,14 @@ const PREPARE_PHOTOS = [
   "Your area, so we can tell you about collection or an on-site visit.",
 ];
 
-export const SERVICE_PAGES: ServicePage[] = [
+const RAW_SERVICE_PAGES: ServicePage[] = [
   {
     slug: "sofa-repair-upholstery",
     quoteId: "sofa-repair",
     name: "Sofa repair and upholstery",
-    seoTitle: "Sofa repair and reupholstery",
+    seoTitle: "Sofa Repair & Reupholstery in {area}",
     seoDescription:
-      "Sofa repair and reupholstery: new fabric or leather, foam and cushion replacement, frame repairs and torn seams. Send photos on WhatsApp for a quote.",
+      "Sofa repair and reupholstery in {area}: new fabric or leather, foam and cushion replacement, frame repairs and torn seams. Send photos on WhatsApp for a quote.",
     intro:
       "A good sofa frame can outlast its fabric and foam several times over. We repair and reupholster sofas, sectionals and sofa sets so you can keep the piece you love, in a new fabric or leather of your choice.",
     involves: [
@@ -78,6 +80,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
     beforeAfterService: "sofa-repair",
     related: [
+      { href: "/services/leather-sofa-restoration", label: "Leather sofa restoration" },
       { href: "/services/foam-cushion-replacement", label: "Foam and cushion replacement" },
       { href: "/materials", label: "Fabrics and leathers we use" },
       { href: "/resources/leather-vs-fabric-upholstery", label: "Leather or fabric: which upholstery suits you" },
@@ -85,12 +88,76 @@ export const SERVICE_PAGES: ServicePage[] = [
     ],
   },
   {
+    slug: "leather-sofa-restoration",
+    quoteId: "sofa-repair",
+    name: "Leather sofa restoration",
+    seoTitle: "Leather Sofa Restoration & Repair in {area}",
+    seoDescription:
+      "Leather sofa and recliner restoration in {area}: peeling or cracked leather replaced in new leather, faux leather, suede or fabric, plus foam and frame repairs.",
+    intro:
+      "Peeling leather is the most common reason people send us photos of a sofa. The surface flakes off in strips, usually on the seats and arms first, while the frame underneath is still sound. We strip the worn covering and restore the sofa in a new leather, faux leather, suede or fabric, so it looks and feels new again.",
+    involves: [
+      "Checking the frame, springs, foam and any recliner mechanism before quoting",
+      "Stripping the peeling or cracked covering completely",
+      "Reupholstering in new leather, faux leather, suede-look fabric or fabric, in the colour you choose",
+      "Replacing flat seat and back foam while the covering is off",
+      "Repairing loose joints and recliner mechanisms at the same time, if they need it",
+    ],
+    problems: [
+      "Leather that peels or flakes in strips",
+      "Cracked, dry or split leather on seats, arms and headrests",
+      "Torn seams and worn piping",
+      "Faded or patchy colour",
+      "Seats that have gone flat under worn leather",
+    ],
+    furniture: ["Leather two- and three-seater sofas", "Leather recliners and recliner sofas", "Leather sectionals", "Leather armchairs, headboards and beds"],
+    materials: ["Leather", "Faux leather", "Suede-look fabrics", "Upholstery fabrics", "Foam and cushion fillings"],
+    prepare: [
+      "A close-up photo of the peeling or cracked area, and one of the whole sofa from the front.",
+      "If it is a recliner, a short video of it opening and closing.",
+      "Whether you want to keep a leather look or change to suede or fabric.",
+      "Your area, so we can tell you about collection or an on-site visit.",
+    ],
+    faqs: [
+      {
+        q: "Why is my leather sofa peeling?",
+        a: "Most sofas that peel are covered in bonded or PU leather: a thin coated layer on a fabric backing. Over time, body heat, sunlight and cleaning products break the coating down and it lifts off in flakes. The frame is usually fine, which is why the sofa is worth restoring.",
+      },
+      {
+        q: "Can peeling leather be glued or painted back?",
+        a: "Not in a way that lasts. Once the coating has started to lift, more of it follows, so patches and paints only hide the problem for a short time. Replacing the covering is the repair that lasts.",
+      },
+      {
+        q: "Can I change from leather to fabric or suede?",
+        a: "Yes. When the sofa is reupholstered you can choose any covering we work with, so you can keep a leather look or change to suede or fabric.",
+      },
+      {
+        q: "How much does leather sofa restoration cost?",
+        a: "It depends on the size of the sofa, whether it has recliners, and the covering you choose. Send photos and we will reply on WhatsApp with what it needs and a price before any work starts.",
+      },
+    ],
+    images: [
+      { src: "/media/client/before-tan-leather-3-seater.webp", alt: "Tan leather three-seater recliner sofa with peeling leather before restoration", tag: "Before" },
+      { src: "/media/before-after/tan-leather-3-seater-after.webp", alt: "The same three-seater after restoration", tag: "After" },
+      { src: "/media/client/before-tan-leather-2-seater.webp", alt: "Tan leather two-seater recliner with peeling leather on the seats", tag: "Before" },
+      { src: "/media/before-after/grey-recliner-2-seater-after.webp", alt: "Two-seater recliner after reupholstery in grey suede", tag: "After" },
+    ],
+    clips: [{ name: "before-peeling-leather", label: "Peeling leather on a sofa before repair" }],
+    beforeAfterService: "sofa-repair",
+    related: [
+      { href: "/services/sofa-repair-upholstery", label: "Sofa repair and upholstery" },
+      { href: "/services/recliner-repair", label: "Recliner repair" },
+      { href: "/resources/how-to-fix-a-peeling-leather-sofa", label: "What to do about a peeling leather sofa" },
+      { href: "/resources/leather-vs-fabric-upholstery", label: "Leather or fabric: which upholstery suits you" },
+    ],
+  },
+  {
     slug: "recliner-repair",
     quoteId: "recliner-repair",
     name: "Recliner repair",
-    seoTitle: "Recliner repair: mechanisms, footrests and upholstery",
+    seoTitle: "Recliner Repair in {area}: Mechanisms & Upholstery",
     seoDescription:
-      "Recliner repair for chairs and recliner sofas: mechanisms that stick or won't close, footrests, handles and recliner reupholstery. Send photos for a quote.",
+      "Recliner repair in {area} for chairs and recliner sofas: mechanisms that stick or won't close, footrests, handles and recliner reupholstery. Send photos for a quote.",
     intro:
       "Recliners have more moving parts than an ordinary sofa, so they need someone who understands the mechanism as well as the upholstery. We repair single recliners and recliner sofas, and reupholster them when the covering is worn.",
     involves: ["Repairing and replacing recliner mechanisms", "Fixing footrests, handles, levers and cables", "Reupholstering recliners in leather, suede or fabric", "Replacing worn seat and back foam"],
@@ -137,9 +204,9 @@ export const SERVICE_PAGES: ServicePage[] = [
     slug: "furniture-restoration",
     quoteId: "sofa-repair",
     name: "Furniture restoration",
-    seoTitle: "Furniture restoration and refurbishment",
+    seoTitle: "Furniture Restoration & Refurbishment in {area}",
     seoDescription:
-      "Furniture restoration and refurbishment for sofas, chairs, dining sets and wooden pieces: frames, finishes, foam and upholstery. Send photos for a quote.",
+      "Furniture restoration in {area} for sofas, chairs, dining sets and wooden pieces: frames, finishes, foam and upholstery. Send photos for a quote.",
     intro:
       "Restoration brings a whole piece back into use: the frame, the finish and the upholstery together. It suits furniture with sentimental value, solid older pieces, and sets you would rather keep than replace.",
     involves: ["Assessing the frame, joints, finish and upholstery", "Re-gluing and strengthening loose joints and frames", "Refinishing wood and polishing", "Reupholstering seats and backs"],
@@ -173,7 +240,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     slug: "wooden-furniture-repair-polishing",
     quoteId: "wood-restoration",
     name: "Wooden furniture repair and polishing",
-    seoTitle: "Wooden furniture repair, polishing and refinishing",
+    seoTitle: "Wooden Furniture Repair & Polishing in {area}",
     seoDescription:
       "Wooden furniture repair, polishing and refinishing for dining sets, chairs, tables and cabinets, including mahogany and solid wood. Send photos for a quote.",
     intro:
@@ -209,9 +276,9 @@ export const SERVICE_PAGES: ServicePage[] = [
     slug: "custom-furniture",
     quoteId: "custom-furniture",
     name: "Custom furniture",
-    seoTitle: "Custom furniture made to order",
+    seoTitle: "Custom Furniture Made to Order in {area}",
     seoDescription:
-      "Custom furniture made to order: sofas, sectionals, beds, headboards, dining sets and cabinets in your size, fabric and colour. Design in 3D or send a photo.",
+      "Custom furniture made to order in {area}: sofas, sectionals, beds, headboards, dining sets and cabinets in your size, fabric and colour. Design in 3D or send a photo.",
     intro:
       "Tell us what you need and we will make it to your size, fabric and colour. Start from a picture in our catalogue, a photo you have found, or a sofa you design in our 3D studio.",
     involves: ["Agreeing the design, size, fabric and colour with you on WhatsApp", "Building the frame and upholstering it in the workshop", "Delivering the finished piece"],
@@ -253,8 +320,8 @@ export const SERVICE_PAGES: ServicePage[] = [
     slug: "furniture-cleaning",
     quoteId: "deep-cleaning",
     name: "Furniture cleaning",
-    seoTitle: "Sofa, upholstery and mattress cleaning",
-    seoDescription: "Deep cleaning for sofas, upholstered chairs and mattresses. Send photos of the piece and the stains for a quote on WhatsApp.",
+    seoTitle: "Sofa & Mattress Cleaning in {area}",
+    seoDescription: "Sofa, upholstered chair and mattress deep cleaning in {area}. Send photos of the piece and the stains for a quote on WhatsApp.",
     intro: "Upholstered furniture collects dust, spills and stains. A deep clean freshens sofas, chairs and mattresses, and is often the first thing to try before reupholstery.",
     involves: ["Deep cleaning sofa and chair upholstery", "Mattress cleaning", "Advice on whether a stain can be cleaned or needs new fabric"],
     problems: ["Stains and spills", "Dull, dusty fabric", "Odours in sofas and mattresses"],
@@ -289,7 +356,7 @@ export const SERVICE_PAGES: ServicePage[] = [
     slug: "curtains-blinds",
     quoteId: "curtains",
     name: "Curtains and blinds",
-    seoTitle: "Curtains, sheers and blinds made to measure",
+    seoTitle: "Curtains & Blinds Made to Measure in {area}",
     seoDescription:
       "Curtains, sheers and blinds made to measure, in blackout, lined and decorative fabrics, plus matching cushions. Send window sizes and photos for a quote.",
     intro:
@@ -330,8 +397,8 @@ export const SERVICE_PAGES: ServicePage[] = [
     slug: "foam-cushion-replacement",
     quoteId: "sofa-repair",
     name: "Foam and cushion replacement",
-    seoTitle: "Sofa foam and cushion replacement",
-    seoDescription: "Sofa foam and cushion replacement for seats that sag or feel flat, on sofas, sectionals, recliners and chairs. Send photos for a quote on WhatsApp.",
+    seoTitle: "Sofa Foam & Cushion Replacement in {area}",
+    seoDescription: "Sofa foam and cushion replacement in {area} for seats that sag or feel flat, on sofas, sectionals, recliners and chairs. Send photos for a quote on WhatsApp.",
     intro:
       "When a sofa sinks as you sit, or the cushions have lost their shape, the foam is usually worn out. Replacing it makes the sofa comfortable again, and can be done with or without new fabric.",
     involves: ["Replacing seat and back foam", "Refilling and reshaping cushions", "Fixing sagging seats", "New covers at the same time, if you want them"],
@@ -360,9 +427,13 @@ export const SERVICE_PAGES: ServicePage[] = [
     clips: [{ name: "workshop-team-repair", label: "Our team repairing a sofa in the workshop" }],
     related: [
       { href: "/services/sofa-repair-upholstery", label: "Sofa repair and upholstery" },
+      { href: "/resources/signs-your-sofa-needs-new-foam", label: "Signs your sofa needs new foam" },
       { href: "/resources/repair-or-replace-your-sofa", label: "Should you repair or replace your sofa?" },
     ],
   },
 ];
+
+/** Titles and descriptions use {area}: "Kenya", or the confirmed city in content/seo/site.json. */
+export const SERVICE_PAGES: ServicePage[] = RAW_SERVICE_PAGES.map((p) => ({ ...p, seoTitle: localise(p.seoTitle), seoDescription: localise(p.seoDescription) }));
 
 export const getServicePage = (slug: string) => SERVICE_PAGES.find((s) => s.slug === slug);

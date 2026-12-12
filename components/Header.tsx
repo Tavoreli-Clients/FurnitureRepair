@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { Logo } from "./Logo";
 import { WhatsAppIcon } from "./WhatsAppIcon";
+import { SocialIcons, type SocialLink } from "./SocialIcons";
 
 type Dep = { slug: string; name: string; categories: { slug: string; name: string }[] };
 
@@ -17,7 +18,7 @@ const NAV = [
   { href: "/contact", label: "Contact" },
 ];
 
-export function Header({ departments, waHref }: { departments: Dep[]; waHref: string }) {
+export function Header({ departments, social, waHref }: { departments: Dep[]; social: SocialLink[]; waHref: string }) {
   const pathname = usePathname();
   const overHero = pathname === "/";
   const [scrolled, setScrolled] = useState(false);
@@ -83,6 +84,7 @@ export function Header({ departments, waHref }: { departments: Dep[]; waHref: st
         </nav>
 
         <div className="flex items-center gap-2">
+          <SocialIcons links={social} tone={transparent ? "light" : "dark"} size="sm" className="mr-2 hidden xl:flex" />
           <a
             href={waHref}
             target="_blank"
@@ -222,6 +224,12 @@ export function Header({ departments, waHref }: { departments: Dep[]; waHref: st
                 <WhatsAppIcon /> Chat on WhatsApp
               </a>
             </div>
+            {social.length > 0 && (
+              <div className="mt-8">
+                <p className="eyebrow">Follow our work</p>
+                <SocialIcons links={social} tone="dark" className="mt-3" />
+              </div>
+            )}
           </nav>
         </div>
       )}
