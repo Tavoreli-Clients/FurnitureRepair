@@ -50,7 +50,7 @@ Edit `social` in `content/business.json`. Paste the full page link; `""` shows t
 ## Media rules
 
 - `public/media/client` and `public/media/clips` are the client's own photos and videos.
-- `public/media/hero` is the hero film (2026-12: leather sofa restoration + finished rooms, ending on the logo). Muted 480p (phones), 720p and 1080p copies plus a poster. To replace it, keep the file names or update `components/HeroFilm.tsx`.
+- `public/media/hero` is the full-screen hero film (leather sofa restoration + finished rooms, ending on the logo on navy). Two muted cuts: `hero-wide-*` (16:9, logo on the right, clear of the headline) and `hero-tall-*` (9:16 for phones, logo in the top third), each with a poster. `restore-film-logo.webp` is the social share image.
 - `media-originals/` (not committed) holds read-only copies of the client's original files.
 
 ## SEO and search
