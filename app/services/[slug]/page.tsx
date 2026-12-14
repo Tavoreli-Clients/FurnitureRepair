@@ -176,7 +176,7 @@ export default async function ServiceLanding({ params }: PageProps<"/services/[s
 
       <section className="container-x grid gap-12 py-16 lg:grid-cols-[1.4fr_1fr]">
         <div>
-          <h2 className="text-3xl font-semibold">Questions people ask</h2>
+          <h2 className="text-3xl font-semibold">{s.name}: questions people ask</h2>
           <div className="mt-6 divide-y divide-line border-y border-line">
             {s.faqs.map((f) => (
               <details key={f.q} className="group py-4">

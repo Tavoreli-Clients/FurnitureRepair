@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AskPanel } from "@/components/AskPanel";
+import { CategoryHelp } from "@/components/CategoryHelp";
 import { CategoryPills } from "@/components/CategoryPills";
 import { PageHeader } from "@/components/PageHeader";
 import { ProductCard } from "@/components/ProductCard";
@@ -50,6 +51,7 @@ export default async function DepartmentPage({ params }: PageProps<"/shop/[depar
         <div className="mt-16">
           <AskPanel what={`a ${dep.name.toLowerCase()} piece you don't see here`} />
         </div>
+        <CategoryHelp department={dep.slug} item={dep.slug === "custom-furniture" || dep.slug === "soft-furnishings" ? dep.name : `${dep.name} furniture`} />
       </section>
     </>
   );

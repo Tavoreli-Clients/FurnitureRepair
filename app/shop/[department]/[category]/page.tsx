@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AskPanel } from "@/components/AskPanel";
+import { CategoryHelp } from "@/components/CategoryHelp";
 import { CategoryPills } from "@/components/CategoryPills";
 import { PageHeader } from "@/components/PageHeader";
 import { ProductCard } from "@/components/ProductCard";
@@ -64,6 +65,7 @@ export default async function CategoryPage({ params }: PageProps<"/shop/[departm
         <div className={list.length ? "mt-16" : ""}>
           <AskPanel what={f.cat.name} />
         </div>
+        <CategoryHelp department={f.dep.slug} item={f.cat.name} />
       </section>
     </>
   );
