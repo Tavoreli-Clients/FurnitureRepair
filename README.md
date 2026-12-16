@@ -34,8 +34,9 @@ Edit `social` in `content/business.json`. Paste the full page link; `""` shows t
 
 ## Deploying on Cloudflare Workers
 
-`wrangler.jsonc` and `open-next.config.ts` hold the Cloudflare setup. `npx wrangler deploy` first runs the OpenNext build and copies the pre-built pages into the Worker's static assets, so pages are served ready-made instead of being re-rendered on every visit (re-rendering went past the free plan's CPU limit and caused error 1102 / "Internal Server Error"). The Worker name in `wrangler.jsonc` must match the one in Cloudflare (`furniturerepair`).
+`wrangler.jsonc` and `open-next.config.ts` hold the Cloudflare setup. Cloudflare build settings: build command `npm run build` (runs the OpenNext build, which runs `next build` itself), deploy command `npx wrangler deploy` (hands over to `opennextjs-cloudflare deploy`, which copies the pre-built pages into the Worker's static assets). Pages are served ready-made instead of being re-rendered on every visit (re-rendering went past the free plan's CPU limit and caused error 1102 / "Internal Server Error"). The Worker name in `wrangler.jsonc` must match the one in Cloudflare (`furniturerepair`).
 
+- `npm run build:next`: plain Next.js build only (quick check).
 - `npm run preview`: build and run the Worker locally.
 - `npm run deploy`: build and deploy from your own computer (needs `npx wrangler login`).
 
@@ -49,7 +50,7 @@ Edit `social` in `content/business.json`. Paste the full page link; `""` shows t
 ## Media rules
 
 - `public/media/client` and `public/media/clips` are the client's own photos and videos.
-- `public/media/hero` is the hero film (2026-12: leather sofa restoration + finished rooms, ending on the logo). Muted 480p (phones), 720p and 1080p copies plus a poster. To replace it, keep the file names or update `components/HeroFilm.tsx`.
+- `public/media/hero` is the full-screen hero film (leather sofa restoration + finished rooms, ending on the logo on navy). Two muted cuts: `hero-wide-*` (16:9, logo on the right, clear of the headline) and `hero-tall-*` (9:16 for phones, logo in the top third), each with a poster. `restore-film-logo.webp` is the social share image.
 - `media-originals/` (not committed) holds read-only copies of the client's original files.
 
 ## SEO and search
