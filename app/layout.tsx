@@ -4,6 +4,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFab } from "@/components/WhatsAppFab";
+import { LiveChat } from "@/components/LiveChat";
 import { business, departments, socialLinks } from "@/lib/content";
 import { waLink } from "@/lib/whatsapp";
 import { businessLd, seo, websiteLd } from "@/lib/seo";
@@ -47,6 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </main>
         <Footer />
         <WhatsAppFab />
+        <LiveChat />
         <JsonLd data={[businessLd(), websiteLd()]} />
         <Analytics />
       </body>

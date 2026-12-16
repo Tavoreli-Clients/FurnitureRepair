@@ -14,6 +14,7 @@
     "cf-build": "opennextjs-cloudflare build"
   },
   "dependencies": {
+    "@livechat/widget-react": "^1.4.1",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "@vercel/blob": "^2.9.0",
@@ -39,5 +40,9 @@
     "tailwindcss": "4.3.3",
     "typescript": "^5",
     "wrangler": "^4.173.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261208.1": true
   }
 }
